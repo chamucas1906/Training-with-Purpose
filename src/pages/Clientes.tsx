@@ -36,10 +36,10 @@ function Lista() {
       <div className="flex gap-3 mb-5">
         <div className="relative flex-1 max-w-[360px]">
           <span className="absolute left-3 top-1/2 -translate-y-1/2 font-mono text-slate text-[13px]">→</span>
-          <input className="field pl-8" placeholder="Pesquisar por nome, ID ou email" value={q} onChange={(e) => setQ(e.target.value)} />
+          <input aria-label="Pesquisar clientes" className="field pl-8" placeholder="Pesquisar por nome, ID ou email" value={q} onChange={(e) => setQ(e.target.value)} />
         </div>
-        <select className="field !w-[230px]" value={goal} onChange={(e) => setGoal(e.target.value as Goal | '')}><option value="">Todos os objetivos</option>{Object.entries(GOALS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select>
-        <select className="field !w-[210px]" value={st} onChange={(e) => setSt(e.target.value)}>{stOpts.map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select>
+        <select aria-label="Filtrar por objetivo" className="field !w-[230px]" value={goal} onChange={(e) => setGoal(e.target.value as Goal | '')}><option value="">Todos os objetivos</option>{Object.entries(GOALS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select>
+        <select aria-label="Filtrar por estado" className="field !w-[210px]" value={st} onChange={(e) => setSt(e.target.value)}>{stOpts.map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select>
         <div className="ml-auto flex items-center gap-2"><span className="label">Ordenar</span><Seg value={sort} onChange={setSort} options={[{ v: 'nome', l: 'Nome' }, { v: 'idade', l: 'Idade' }, { v: 'data', l: 'Avaliação' }]} /></div>
       </div>
       <div className="border hair">
@@ -51,7 +51,7 @@ function Lista() {
             {rows.map(({ c, last, status, idade }) => (
               <tr key={c.id} className="border-b hair row-hover cursor-pointer" onClick={() => s.nav({ page: 'cliente', id: c.id })}>
                 <td className="px-5 py-3.5 font-mono text-[12.5px] text-slate">{c.id}</td>
-                <td><span className="text-off">{c.nome}</span><span className="block text-[12.5px] text-slate">{c.profissao}</span></td>
+                <td><button className="text-left"><span className="text-off">{c.nome}</span><span className="block text-[12.5px] text-slate">{c.profissao}</span></button></td>
                 <td className="font-mono">{idade}</td>
                 <td>{GOALS_SHORT[c.objetivo]}</td>
                 <td className="text-slate">{EXPERIENCE[c.experiencia]}</td>
@@ -123,14 +123,14 @@ function Carteira() {
                   const d = daysBetween(c.comercial.dataContacto, today)
                   return (
                     <div key={c.id} className="border hair p-2.5 hover:border-gold/70 cursor-pointer group" onClick={() => setEdit(c)}>
-                      <div className="text-[13px] leading-tight">{c.nome}</div>
+                      <button className="text-[13px] leading-tight text-left">{c.nome}</button>
                       <div className="text-[12px] text-slate mt-1 leading-snug">{c.comercial.servico || 'Sem serviço definido'}</div>
                       {c.comercial.proximaAcao && <div className="text-[12px] mt-2 leading-snug"><span className="text-goldink font-mono">→ </span>{c.comercial.proximaAcao}</div>}
                       <div className="flex items-center justify-between mt-2 pt-2 border-t hair">
                         <span className={`font-mono text-[11px] ${d > 7 && !['acompanhamento', 'inativo'].includes(st.key) ? 'text-goldink' : 'text-slate'}`}>{fmtDate(c.comercial.dataContacto).slice(0, 6)} · {d}d</span>
-                        <span className="flex gap-1 opacity-0 group-hover:opacity-100">
-                          <button className="font-mono text-[12px] text-slate hover:text-goldink px-1" onClick={(e) => { e.stopPropagation(); move(c, -1) }}>←</button>
-                          <button className="font-mono text-[12px] text-slate hover:text-goldink px-1" onClick={(e) => { e.stopPropagation(); move(c, 1) }}>→</button>
+                        <span className="flex gap-1 opacity-0 group-hover:opacity-100 group-focus-within:opacity-100">
+                          <button aria-label="Mover para a etapa anterior" className="font-mono text-[12px] text-slate hover:text-goldink px-1" onClick={(e) => { e.stopPropagation(); move(c, -1) }}>←</button>
+                          <button aria-label="Mover para a etapa seguinte" className="font-mono text-[12px] text-slate hover:text-goldink px-1" onClick={(e) => { e.stopPropagation(); move(c, 1) }}>→</button>
                         </span>
                       </div>
                     </div>

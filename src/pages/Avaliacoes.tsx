@@ -22,7 +22,7 @@ export default function Avaliacoes() {
         right={<button className="btn-gold" onClick={() => setPick(true)}>→ Nova avaliação</button>} />
       <div className="flex items-center gap-3 mb-5">
         <Seg value={f} onChange={setF} options={[{ v: 'todas', l: `Todas · ${s.assessments.length}` }, { v: 'pendentes', l: `Pendentes · ${s.assessments.filter((a) => a.status !== 'concluida').length}` }, { v: 'concluidas', l: 'Concluídas' }]} />
-        <input className="field !w-[300px] ml-auto" placeholder="Pesquisar cliente ou ID" value={q} onChange={(e) => setQ(e.target.value)} />
+        <input aria-label="Pesquisar avaliações" className="field !w-[300px] ml-auto" placeholder="Pesquisar cliente ou ID" value={q} onChange={(e) => setQ(e.target.value)} />
       </div>
       <div className="border hair">
         <table className="w-full text-[13.5px]">
@@ -35,7 +35,7 @@ export default function Avaliacoes() {
                 <tr key={a.id} className="border-b hair row-hover cursor-pointer" onClick={() => s.nav({ page: a.status === 'concluida' ? 'relatorios' : 'avaliacao', id: a.id })}>
                   <td className="px-5 py-3.5 font-mono text-[12.5px] text-slate">{a.id}</td>
                   <td className="font-mono text-[13px]">{fmtDateTime(a.data)}</td>
-                  <td>{c.nome} <span className="text-slate">· {ageFrom(c.nascimento)}</span></td>
+                  <td><button className="text-left">{c.nome} <span className="text-slate">· {ageFrom(c.nascimento)}</span></button></td>
                   <td className="text-slate">{a.tipo === 'inicial' ? 'Inicial' : 'Reavaliação'}</td>
                   <td>{GOALS_SHORT[a.objetivos.principal]}</td>
                   <td className="font-mono text-[13px]">{a.bateria.length ? `${done}/${a.bateria.length}` : '—'}</td>

@@ -34,14 +34,14 @@ export default function Evolucao() {
   return (
     <>
       <PageHeader n="05 / EVOLUÇÃO" title="Evolução" sub={`${GOALS[c.objetivo]} · ${list.length} avaliações concluídas`}
-        right={<select className="field !w-[260px]" value={cid} onChange={(e) => setCid(e.target.value)}>{eligible.map((x) => <option key={x.id} value={x.id}>{x.nome} · {clientAssessments(s, x.id).filter((y) => y.status === 'concluida').length} aval.</option>)}</select>} />
+        right={<select aria-label="Cliente" className="field !w-[260px]" value={cid} onChange={(e) => setCid(e.target.value)}>{eligible.map((x) => <option key={x.id} value={x.id}>{x.nome} · {clientAssessments(s, x.id).filter((y) => y.status === 'concluida').length} aval.</option>)}</select>} />
 
       {list.length < 2 && <div className="border border-gold p-4 mb-6 text-[13px]">Este cliente tem apenas uma avaliação concluída. A comparação fica disponível após a primeira reavaliação.</div>}
 
       <div className="flex items-end gap-4 mb-6">
-        <div><div className="label mb-1.5">Avaliação base · A</div><Picker list={list} v={a.id} onChange={setA} /></div>
+        <div><div className="label mb-1.5">Avaliação base · A</div><Picker label="Avaliação base" list={list} v={a.id} onChange={setA} /></div>
         <span className="font-mono text-goldink pb-2">→</span>
-        <div><div className="label mb-1.5">Comparar com · B</div><Picker list={list} v={b.id} onChange={setB} /></div>
+        <div><div className="label mb-1.5">Comparar com · B</div><Picker label="Comparar com" list={list} v={b.id} onChange={setB} /></div>
         <div className="ml-auto flex gap-5 text-[13px] pb-1.5">
           <span><span className="font-display text-[22px] text-goldink mr-1.5">{counts.melhoria ?? 0}</span>melhorias</span>
           <span><span className="font-display text-[22px] mr-1.5">{counts.regressao ?? 0}</span>regressões</span>
@@ -128,8 +128,8 @@ export default function Evolucao() {
   )
 }
 
-function Picker({ list, v, onChange }: { list: Assessment[]; v: string; onChange: (v: string) => void }) {
-  return <select className="field !w-[240px] font-mono text-[13px]" value={v} onChange={(e) => onChange(e.target.value)}>{list.map((x) => <option key={x.id} value={x.id}>{fmtDate(x.data)} · {x.tipo === 'inicial' ? 'Inicial' : 'Reaval.'}</option>)}</select>
+function Picker({ list, v, onChange, label }: { list: Assessment[]; v: string; onChange: (v: string) => void; label: string }) {
+  return <select aria-label={label} className="field !w-[240px] font-mono text-[13px]" value={v} onChange={(e) => onChange(e.target.value)}>{list.map((x) => <option key={x.id} value={x.id}>{fmtDate(x.data)} · {x.tipo === 'inicial' ? 'Inicial' : 'Reaval.'}</option>)}</select>
 }
 
 function TestRow({ m, list, a, b }: { m: Metric; list: Assessment[]; a: Assessment; b: Assessment }) {

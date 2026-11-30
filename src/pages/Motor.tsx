@@ -101,7 +101,7 @@ function Engine() {
         <aside className="sticky top-6 space-y-4">
           <div className="border hair p-4">
             <div className="label mb-2">Cliente</div>
-            <select className="field" value={c.id} onChange={(e) => { const d = openDraft(s, e.target.value); if (d) s.nav({ page: 'motor', id: d.id }); else { setPreviewClient(e.target.value); if (s.route.id) s.nav({ page: 'motor' }) } }}>
+            <select aria-label="Cliente" className="field" value={c.id} onChange={(e) => { const d = openDraft(s, e.target.value); if (d) s.nav({ page: 'motor', id: d.id }); else { setPreviewClient(e.target.value); if (s.route.id) s.nav({ page: 'motor' }) } }}>
               {s.clients.map((x) => <option key={x.id} value={x.id}>{x.nome}{openDraft(s, x.id) ? ' · rascunho' : ''}</option>)}
             </select>
             <div className="mt-2 font-mono text-[11.5px] text-slate">{a ? `${a.id} · ${a.status === 'rascunho' ? 'rascunho' : a.status}` : 'Pré-visualização com o perfil atual'}</div>
@@ -159,7 +159,7 @@ function Engine() {
                 {g === 'TODOS' ? 'Todos' : STATUS_LABEL[g]} <span className="text-slate">{g === 'TODOS' ? out.recs.length : out.recs.filter((r) => r.status === g).length}</span>
               </button>
             ))}
-            <select className="field !w-[130px] !py-1 !px-2 ml-auto !text-[13px]" value={cat} onChange={(e) => setCat(e.target.value as Category | '')}>
+            <select aria-label="Filtrar por categoria" className="field !w-[130px] !py-1 !px-2 ml-auto !text-[13px]" value={cat} onChange={(e) => setCat(e.target.value as Category | '')}>
               <option value="">Todas as categorias</option>{CATEGORY_ORDER.map((k) => <option key={k} value={k}>{CATEGORY_SHORT[k]}</option>)}
             </select>
           </div>
@@ -349,7 +349,7 @@ function AddModal({ recMap, sel, onAdd, onClose, onSheet }: { recMap: Record<str
   const list = TESTS.filter((t) => !q || (t.nome + t.capacidade).toLowerCase().includes(q.toLowerCase()))
   return (
     <Modal open onClose={onClose} n="+" title="Adicionar teste manualmente" width={680}>
-      <input autoFocus className="field mb-4" placeholder="Pesquisar teste ou capacidade" value={q} onChange={(e) => setQ(e.target.value)} />
+      <input aria-label="Pesquisar teste ou capacidade" autoFocus className="field mb-4" placeholder="Pesquisar teste ou capacidade" value={q} onChange={(e) => setQ(e.target.value)} />
       {CATEGORY_ORDER.map((k) => {
         const ts = list.filter((t) => t.categoria === k)
         if (!ts.length) return null
@@ -381,7 +381,7 @@ function Catalogo() {
   return (
     <>
       <div className="flex items-center gap-3 mb-6">
-        <input className="field !w-[340px]" placeholder="Pesquisar no catálogo" value={q} onChange={(e) => setQ(e.target.value)} />
+        <input aria-label="Pesquisar no catálogo" className="field !w-[340px]" placeholder="Pesquisar no catálogo" value={q} onChange={(e) => setQ(e.target.value)} />
         <span className="text-[13px] text-slate ml-auto">{TESTS.filter((t) => t.equipamento.every((e) => s.settings.equipamento[e])).length} de {TESTS.length} disponíveis com o equipamento configurado ·</span>
         <button className="btn-ghost !px-0" onClick={() => s.nav({ page: 'definicoes' })}>Configurar equipamento →</button>
       </div>

@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react'
+import React, { useEffect, useId, useLayoutEffect, useRef } from 'react'
 import type { RecStatus, Tri } from '../types'
 import { STATUS_LABEL, fmtTime } from '../lib/utils'
 import { useStore } from '../store'
@@ -169,8 +169,21 @@ export function Toasts() {
   )
 }
 
+// Rótulo ligado ao campo seguinte do mesmo bloco (<div><L/>campo</div>): htmlFor/id para controlos nativos,
+// role=group + aria-labelledby para grupos de botões (Seg, TriToggle, chips). Evita ligar 60 sítios à mão.
 export function L({ children, className = '' }: { children: React.ReactNode; className?: string }) {
-  return <label className={`label block mb-1.5 ${className}`}>{children}</label>
+  const uid = useId()
+  const ref = useRef<HTMLLabelElement>(null)
+  useLayoutEffect(() => {
+    const lab = ref.current
+    if (!lab) return
+    for (let el = lab.nextElementSibling; el; el = el.nextElementSibling) {
+      const ctl = el.matches('input,select,textarea') ? el : el.querySelector('input,select,textarea')
+      if (ctl) { if (!ctl.id) ctl.id = `${uid}-c`; lab.htmlFor = ctl.id; return }
+      if (el.querySelector('button')) { lab.id = uid; el.setAttribute('role', 'group'); el.setAttribute('aria-labelledby', uid); return }
+    }
+  })
+  return <label ref={ref} className={`label block mb-1.5 ${className}`}>{children}</label>
 }
 
 export function Empty({ title, children }: { title: string; children?: React.ReactNode }) {

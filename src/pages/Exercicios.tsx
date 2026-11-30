@@ -39,14 +39,14 @@ export default function Exercicios() {
         right={<><button className="btn-line" onClick={() => setSrc(true)}>Fontes e licenças</button><button className="btn-gold" onClick={() => setForm({ open: true, ex: null })}>[ + ] Novo exercício</button></>} />
 
       <div className="flex gap-3 items-center">
-        <input className="field !w-[360px]" placeholder="Pesquisar (ex.: supino, remo)" value={q.text} autoFocus onChange={(e) => set({ text: e.target.value })} />
-        <select className={sel2} value={q.group} onChange={(e) => set({ group: e.target.value })}>
+        <input aria-label="Pesquisar exercícios" className="field !w-[360px]" placeholder="Pesquisar (ex.: supino, remo)" value={q.text} autoFocus onChange={(e) => set({ text: e.target.value })} />
+        <select aria-label="Grupo muscular" className={sel2} value={q.group} onChange={(e) => set({ group: e.target.value })}>
           <option value="">Músculo: todos</option>{MUSCLE_GROUPS.map((g) => <option key={g.key} value={g.key}>{g.label}</option>)}
         </select>
-        <select className={sel2} value={q.equipment} onChange={(e) => set({ equipment: e.target.value })}>
+        <select aria-label="Equipamento" className={sel2} value={q.equipment} onChange={(e) => set({ equipment: e.target.value })}>
           <option value="">Equipamento: todo</option>{Object.entries(EQUIPMENT_PT).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
         </select>
-        <select className={sel2} value={q.category} onChange={(e) => set({ category: e.target.value })}>
+        <select aria-label="Categoria" className={sel2} value={q.category} onChange={(e) => set({ category: e.target.value })}>
           <option value="">Categoria: todas</option>{Object.entries(CATEGORY_PT).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
         </select>
       </div>
