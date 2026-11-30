@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --rc-navy: #0F1B2D;
+  --rc-offwhite: #EDEAE5;
+  --rc-gold: #C9A961;
+  --rc-slate: #5A6B7D;
+  /* Tema claro (por defeito): fundo branco, texto navy, dourado só em detalhes */
+  --c-navy: 255 255 255;
+  --c-off: 15 27 45;
+  --c-slate: 70 86 104;       /* #465668 */
+  --c-goldink: 138 106 31;    /* #8A6A1F */
+}
+/* Zonas escuras (sidebar): valores originais da marca, com ardósia mais clara para leitura */
+.theme-dark {
+  --c-navy: 15 27 45;
+  --c-off: 237 234 229;
+  --c-slate: 148 163 178;
+  --c-goldink: 201 169 97;
+  background: rgb(var(--c-navy));
+  color: rgb(var(--c-off));
+}
+
+html, body, #root { height: 100%; }
+body {
+  background: #FFFFFF;
+  color: #0F1B2D;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+  min-width: 1280px;
+}
+
+@layer components {
+  .label { @apply font-mono text-[11.5px] font-semibold uppercase tracking-[0.12em] text-slate; }
+  .h-display { @apply font-display uppercase tracking-[0.02em] text-off; }
+  .hair { border-color: rgba(70,86,104,0.28); }
+  .hair-strong { border-color: rgba(70,86,104,0.55); }
+  .field {
+    @apply w-full bg-transparent border px-3 py-2 text-[14px] text-off outline-none transition-colors;
+    border-color: rgba(70,86,104,0.5);
+  }
+  .field:focus { border-color: var(--rc-gold); }
+  .field::placeholder { color: rgba(70,86,104,0.8); }
+  select.field option { background: #fff; color: #0F1B2D; }
+  .btn { @apply inline-flex items-center gap-2 px-4 py-2 font-mono font-semibold text-[12px] uppercase tracking-[0.14em] border transition-colors select-none; }
+  .btn-gold { @apply btn border-gold text-ink bg-gold hover:bg-transparent hover:text-goldink; }
+  .btn-line { @apply btn text-off hover:border-gold hover:text-goldink; border-color: rgba(15,27,45,0.35); }
+  .btn-ghost { @apply btn border-transparent text-slate hover:text-off; }
+  .btn:disabled { @apply opacity-40 pointer-events-none; }
+  .chip { @apply inline-flex items-center gap-1.5 px-2.5 py-1 border whitespace-nowrap font-mono text-[11.5px] font-semibold uppercase tracking-[0.1em] cursor-pointer transition-colors; border-color: rgba(70,86,104,0.5); color: rgb(var(--c-off)); }
+  .chip:hover { border-color: var(--rc-gold); }
+  .chip-on { border-color: var(--rc-gold) !important; color: rgb(var(--c-goldink)) !important; }
+  .row-hover:hover { background: rgba(15,27,45,0.04); }
+  .surface { background: rgba(15,27,45,0.03); }
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: rgba(70,86,104,0.5); }
+::-webkit-scrollbar-track { background: transparent; }
+
+input[type=number]::-webkit-inner-spin-button { opacity: 0.4; }
+input[type=date]::-webkit-calendar-picker-indicator { opacity: .6; }
+input[type=range] { accent-color: var(--rc-gold); }
+
+.grain {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .05 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+@keyframes fadein { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.fade-in { animation: fadein .25s ease-out both; }
+@keyframes grow { from { width: 0; } to { width: 100%; } }
+.grow { animation: grow 1.3s linear both; }
+
+/* DemoPlayer (poses): transição início → pico → início. Com "reduzir movimento" fica só a posição inicial. */
+@keyframes demoPeak { 0%, 22% { opacity: 0 } 45%, 62% { opacity: 1 } 85%, 100% { opacity: 0 } }
+.demo-peak { animation: demoPeak 2.6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .demo-peak { animation: none; opacity: 0; } }

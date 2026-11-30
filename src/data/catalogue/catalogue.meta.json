@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "source": {
+    "id": "opengym",
+    "repository": "https://github.com/DuarteSantos8/openGym",
+    "revision": "e4a68a94c42a3c17cbd560d66ce2e46a7048ab99",
+    "revisionDate": "2026-11-15T15:13:08+01:00",
+    "path": "catalogue/exercises + catalogue/i18n/pt.json"
+  },
+  "counts": {
+    "sourceFiles": 6554,
+    "exercisesImported": 5632,
+    "variantDrawingsSkipped": 922,
+    "withPtPtName": 5632,
+    "withPtPtInstructions": 0,
+    "byLicense": {
+      "AGPL-3.0-only": 4309,
+      "MIT": 1323
+    },
+    "byTextSource": {
+      "exercisedb": 1323,
+      "opengym": 4309
+    },
+    "duplicateNameGroups": 6
+  },
+  "duplicateNames": {
+    "barbell seated calf raise": [
+      "0088",
+      "1371"
+    ],
+    "ez barbell spider curl": [
+      "0454",
+      "1628"
+    ],
+    "lever chest press": [
+      "0576",
+      "0577"
+    ],
+    "push-up (on stability ball)": [
+      "0655",
+      "0656"
+    ],
+    "self assisted inverse leg curl": [
+      "0697",
+      "1766"
+    ],
+    "smith reverse calf raises": [
+      "0763",
+      "1394"
+    ]
+  },
+  "languages": {
+    "name": [
+      "en",
+      "pt-PT"
+    ],
+    "description": [
+      "en"
+    ],
+    "instructions": [
+      "en"
+    ]
+  },
+  "media": {
+    "imported": 0,
+    "reason": "Gym visual: reutilização proibida fora da app openGym (catalogue/media/NOTICE.md). Nada foi lido nem copiado.",
+    "excludedInSource": {
+      "stills": 6554,
+      "clips": 6554
+    }
+  },
+  "licenses": {
+    "AGPL-3.0-only": "Texto escrito para o openGym (copyright Duarte Santos). Ver THIRD_PARTY_NOTICES.md.",
+    "MIT": "Texto originário de ExerciseDB v1 via hasaneyldrm/exercises-dataset (copyright Hasan Emir Yıldırım). Aviso preservado em THIRD_PARTY_NOTICES.md."
+  },
+  "contentSha256": "0f8afaaf82ac4ade0330d188627007de482d24f5b322151232f9c58b1d8cd5b7"
+}

@@ -1,0 +1,4068 @@
+{
+ "schema": 1,
+ "media": {
+  "repdb:90-90-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/90-90-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:90-90-switch": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/90-90-switch-start.webp",
+   "peak": "/media/repdb/flat/90-90-switch-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ab-wheel-rollout": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/ab-wheel-rollout-start.webp",
+   "peak": "/media/repdb/flat/ab-wheel-rollout-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:air-bike": {
+   "kind": "image",
+   "url": "/media/repdb/flat/air-bike-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:archer-pull-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/archer-pull-ups-start.webp",
+   "peak": "/media/repdb/flat/archer-pull-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:archer-push-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/archer-push-ups-start.webp",
+   "peak": "/media/repdb/flat/archer-push-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:arnold-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/arnold-press-start.webp",
+   "peak": "/media/repdb/flat/arnold-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:assisted-dips": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/assisted-dips-start.webp",
+   "peak": "/media/repdb/flat/assisted-dips-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:assisted-pull-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/assisted-pull-ups-start.webp",
+   "peak": "/media/repdb/flat/assisted-pull-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:back-extension": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/back-extension-start.webp",
+   "peak": "/media/repdb/flat/back-extension-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:back-lever": {
+   "kind": "image",
+   "url": "/media/repdb/flat/back-lever-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:balance-dome-crunch": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/balance-dome-crunch-start.webp",
+   "peak": "/media/repdb/flat/balance-dome-crunch-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:balance-dome-glute-bridge": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/balance-dome-glute-bridge-start.webp",
+   "peak": "/media/repdb/flat/balance-dome-glute-bridge-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:balance-dome-plank": {
+   "kind": "image",
+   "url": "/media/repdb/flat/balance-dome-plank-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:balance-dome-push-up": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/balance-dome-push-up-start.webp",
+   "peak": "/media/repdb/flat/balance-dome-push-up-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:balance-dome-single-leg-stand": {
+   "kind": "image",
+   "url": "/media/repdb/flat/balance-dome-single-leg-stand-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:balance-dome-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/balance-dome-squat-start.webp",
+   "peak": "/media/repdb/flat/balance-dome-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:balance-dome-squat-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/balance-dome-squat-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:balance-dome-stand": {
+   "kind": "image",
+   "url": "/media/repdb/flat/balance-dome-stand-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:balance-dome-step-up": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/balance-dome-step-up-start.webp",
+   "peak": "/media/repdb/flat/balance-dome-step-up-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ball-leg-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/ball-leg-curl-start.webp",
+   "peak": "/media/repdb/flat/ball-leg-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ball-pike": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/ball-pike-start.webp",
+   "peak": "/media/repdb/flat/ball-pike-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:band-assisted-pull-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/band-assisted-pull-ups-start.webp",
+   "peak": "/media/repdb/flat/band-assisted-pull-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:band-pull-apart": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/band-pull-apart-start.webp",
+   "peak": "/media/repdb/flat/band-pull-apart-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:band-pull-through": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/band-pull-through-start.webp",
+   "peak": "/media/repdb/flat/band-pull-through-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:band-shoulder-external-rotation": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/band-shoulder-external-rotation-start.webp",
+   "peak": "/media/repdb/flat/band-shoulder-external-rotation-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-adductor-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/banded-adductor-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-ankle-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/banded-ankle-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-calf-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/banded-calf-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-chest-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/banded-chest-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-clamshell": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/banded-clamshell-start.webp",
+   "peak": "/media/repdb/flat/banded-clamshell-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-figure-4-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/banded-figure-4-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-fire-hydrant": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/banded-fire-hydrant-start.webp",
+   "peak": "/media/repdb/flat/banded-fire-hydrant-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-glute-bridge": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/banded-glute-bridge-start.webp",
+   "peak": "/media/repdb/flat/banded-glute-bridge-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-good-morning": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/banded-good-morning-start.webp",
+   "peak": "/media/repdb/flat/banded-good-morning-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-hamstring-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/banded-hamstring-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-hip-thrust": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/banded-hip-thrust-start.webp",
+   "peak": "/media/repdb/flat/banded-hip-thrust-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-it-band-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/banded-it-band-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-kneeling-hip-thrust": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/banded-kneeling-hip-thrust-start.webp",
+   "peak": "/media/repdb/flat/banded-kneeling-hip-thrust-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-lat-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/banded-lat-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-lateral-walk": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/banded-lateral-walk-start.webp",
+   "peak": "/media/repdb/flat/banded-lateral-walk-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-overhead-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/banded-overhead-press-start.webp",
+   "peak": "/media/repdb/flat/banded-overhead-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-pallof-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/banded-pallof-press-start.webp",
+   "peak": "/media/repdb/flat/banded-pallof-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-push-up": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/banded-push-up-start.webp",
+   "peak": "/media/repdb/flat/banded-push-up-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-rear-delt-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/banded-rear-delt-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-romanian-deadlift": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/banded-romanian-deadlift-start.webp",
+   "peak": "/media/repdb/flat/banded-romanian-deadlift-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-seated-hip-abduction": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/banded-seated-hip-abduction-start.webp",
+   "peak": "/media/repdb/flat/banded-seated-hip-abduction-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-shoulder-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/banded-shoulder-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/banded-squat-start.webp",
+   "peak": "/media/repdb/flat/banded-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-standing-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/banded-standing-curl-start.webp",
+   "peak": "/media/repdb/flat/banded-standing-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-standing-hip-abduction": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/banded-standing-hip-abduction-start.webp",
+   "peak": "/media/repdb/flat/banded-standing-hip-abduction-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-standing-hip-adduction": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/banded-standing-hip-adduction-start.webp",
+   "peak": "/media/repdb/flat/banded-standing-hip-adduction-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-standing-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/banded-standing-row-start.webp",
+   "peak": "/media/repdb/flat/banded-standing-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-sumo-walk": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/banded-sumo-walk-start.webp",
+   "peak": "/media/repdb/flat/banded-sumo-walk-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-terminal-knee-extension": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/banded-terminal-knee-extension-start.webp",
+   "peak": "/media/repdb/flat/banded-terminal-knee-extension-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:banded-triceps-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/banded-triceps-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:barbell-ab-rollout": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/barbell-ab-rollout-start.webp",
+   "peak": "/media/repdb/flat/barbell-ab-rollout-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:barbell-box-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/barbell-box-squat-start.webp",
+   "peak": "/media/repdb/flat/barbell-box-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:barbell-bulgarian-split-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/barbell-bulgarian-split-squat-start.webp",
+   "peak": "/media/repdb/flat/barbell-bulgarian-split-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:barbell-calf-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/barbell-calf-raise-start.webp",
+   "peak": "/media/repdb/flat/barbell-calf-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:barbell-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/barbell-curl-start.webp",
+   "peak": "/media/repdb/flat/barbell-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:barbell-front-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/barbell-front-raise-start.webp",
+   "peak": "/media/repdb/flat/barbell-front-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:barbell-glute-bridge": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/barbell-glute-bridge-start.webp",
+   "peak": "/media/repdb/flat/barbell-glute-bridge-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:barbell-isometric-squat-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/barbell-isometric-squat-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:barbell-lunge": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/barbell-lunge-start.webp",
+   "peak": "/media/repdb/flat/barbell-lunge-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:barbell-overhead-extension": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/barbell-overhead-extension-start.webp",
+   "peak": "/media/repdb/flat/barbell-overhead-extension-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:barbell-preacher-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/barbell-preacher-curl-start.webp",
+   "peak": "/media/repdb/flat/barbell-preacher-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:barbell-pullover": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/barbell-pullover-start.webp",
+   "peak": "/media/repdb/flat/barbell-pullover-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:barbell-rear-delt-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/barbell-rear-delt-row-start.webp",
+   "peak": "/media/repdb/flat/barbell-rear-delt-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:barbell-reverse-lunge": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/barbell-reverse-lunge-start.webp",
+   "peak": "/media/repdb/flat/barbell-reverse-lunge-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:barbell-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/barbell-row-start.webp",
+   "peak": "/media/repdb/flat/barbell-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:barbell-wrist-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/barbell-wrist-curl-start.webp",
+   "peak": "/media/repdb/flat/barbell-wrist-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:barbell-zercher-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/barbell-zercher-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:barbell-zercher-squat-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/barbell-zercher-squat-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:battle-rope-double-slam": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/battle-rope-double-slam-start.webp",
+   "peak": "/media/repdb/flat/battle-rope-double-slam-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:battle-ropes": {
+   "kind": "image",
+   "url": "/media/repdb/flat/battle-ropes-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bear-crawl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/bear-crawl-start.webp",
+   "peak": "/media/repdb/flat/bear-crawl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bear-plank-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/bear-plank-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:behind-the-back-barbell-shrug": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/behind-the-back-barbell-shrug-start.webp",
+   "peak": "/media/repdb/flat/behind-the-back-barbell-shrug-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:behind-the-neck-lat-pulldown": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/behind-the-neck-lat-pulldown-start.webp",
+   "peak": "/media/repdb/flat/behind-the-neck-lat-pulldown-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:behind-the-neck-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/behind-the-neck-press-start.webp",
+   "peak": "/media/repdb/flat/behind-the-neck-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:behind-the-neck-pull-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/behind-the-neck-pull-ups-start.webp",
+   "peak": "/media/repdb/flat/behind-the-neck-pull-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bench-adductor-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/bench-adductor-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bench-ankle-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/bench-ankle-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bench-bulgarian-split-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/bench-bulgarian-split-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bench-calf-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/bench-calf-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bench-chest-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/bench-chest-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bench-childs-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/bench-childs-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bench-couch-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/bench-couch-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bench-decline-plank-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/bench-decline-plank-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bench-dips": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/bench-dips-start.webp",
+   "peak": "/media/repdb/flat/bench-dips-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bench-figure-4-glute-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/bench-figure-4-glute-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bench-hamstring-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/bench-hamstring-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bench-hollow-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/bench-hollow-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bench-lat-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/bench-lat-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bench-leg-pull-in": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/bench-leg-pull-in-start.webp",
+   "peak": "/media/repdb/flat/bench-leg-pull-in-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bench-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/bench-press-start.webp",
+   "peak": "/media/repdb/flat/bench-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bench-pull": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/bench-pull-start.webp",
+   "peak": "/media/repdb/flat/bench-pull-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bent-arm-barbell-pullover": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/bent-arm-barbell-pullover-start.webp",
+   "peak": "/media/repdb/flat/bent-arm-barbell-pullover-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bent-arm-ez-bar-pullover": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/bent-arm-ez-bar-pullover-start.webp",
+   "peak": "/media/repdb/flat/bent-arm-ez-bar-pullover-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bent-knee-copenhagen-raises": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/bent-knee-copenhagen-raises-start.webp",
+   "peak": "/media/repdb/flat/bent-knee-copenhagen-raises-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bent-over-db-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/bent-over-db-row-start.webp",
+   "peak": "/media/repdb/flat/bent-over-db-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bent-over-ez-bar-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/bent-over-ez-bar-row-start.webp",
+   "peak": "/media/repdb/flat/bent-over-ez-bar-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bicep-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/bicep-curl-start.webp",
+   "peak": "/media/repdb/flat/bicep-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bicycle-crunch": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/bicycle-crunch-start.webp",
+   "peak": "/media/repdb/flat/bicycle-crunch-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bird-dog": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/bird-dog-start.webp",
+   "peak": "/media/repdb/flat/bird-dog-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bird-dog-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/bird-dog-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:boat-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/boat-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bodyweight-calf-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/bodyweight-calf-raise-start.webp",
+   "peak": "/media/repdb/flat/bodyweight-calf-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bodyweight-good-morning": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/bodyweight-good-morning-start.webp",
+   "peak": "/media/repdb/flat/bodyweight-good-morning-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bodyweight-lateral-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/bodyweight-lateral-raise-start.webp",
+   "peak": "/media/repdb/flat/bodyweight-lateral-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bodyweight-overhead-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/bodyweight-overhead-press-start.webp",
+   "peak": "/media/repdb/flat/bodyweight-overhead-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bodyweight-reverse-lunge": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/bodyweight-reverse-lunge-start.webp",
+   "peak": "/media/repdb/flat/bodyweight-reverse-lunge-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bodyweight-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/bodyweight-squat-start.webp",
+   "peak": "/media/repdb/flat/bodyweight-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bow-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/bow-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:box-jump": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/box-jump-start.webp",
+   "peak": "/media/repdb/flat/box-jump-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:box-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/box-squat-start.webp",
+   "peak": "/media/repdb/flat/box-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:bulgarian-split-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/bulgarian-split-squat-start.webp",
+   "peak": "/media/repdb/flat/bulgarian-split-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:burpees": {
+   "kind": "image",
+   "url": "/media/repdb/flat/burpees-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:butterfly-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/butterfly-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cable-bent-over-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/cable-bent-over-row-start.webp",
+   "peak": "/media/repdb/flat/cable-bent-over-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cable-chest-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/cable-chest-press-start.webp",
+   "peak": "/media/repdb/flat/cable-chest-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cable-crunch": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/cable-crunch-start.webp",
+   "peak": "/media/repdb/flat/cable-crunch-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cable-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/cable-curl-start.webp",
+   "peak": "/media/repdb/flat/cable-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cable-external-rotation": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/cable-external-rotation-start.webp",
+   "peak": "/media/repdb/flat/cable-external-rotation-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cable-fly": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/cable-fly-start.webp",
+   "peak": "/media/repdb/flat/cable-fly-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cable-front-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/cable-front-raise-start.webp",
+   "peak": "/media/repdb/flat/cable-front-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cable-hammer-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/cable-hammer-curl-start.webp",
+   "peak": "/media/repdb/flat/cable-hammer-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cable-kickback": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/cable-kickback-start.webp",
+   "peak": "/media/repdb/flat/cable-kickback-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cable-lateral-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/cable-lateral-raise-start.webp",
+   "peak": "/media/repdb/flat/cable-lateral-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cable-overhead-tricep-extension": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/cable-overhead-tricep-extension-start.webp",
+   "peak": "/media/repdb/flat/cable-overhead-tricep-extension-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cable-pallof-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/cable-pallof-press-start.webp",
+   "peak": "/media/repdb/flat/cable-pallof-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cable-pull-through": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/cable-pull-through-start.webp",
+   "peak": "/media/repdb/flat/cable-pull-through-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cable-reverse-fly": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/cable-reverse-fly-start.webp",
+   "peak": "/media/repdb/flat/cable-reverse-fly-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cable-tricep-kickback": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/cable-tricep-kickback-start.webp",
+   "peak": "/media/repdb/flat/cable-tricep-kickback-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cable-upright-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/cable-upright-row-start.webp",
+   "peak": "/media/repdb/flat/cable-upright-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cable-wrist-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/cable-wrist-curl-start.webp",
+   "peak": "/media/repdb/flat/cable-wrist-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:calf-raise-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/calf-raise-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:camel-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/camel-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:captains-chair-knee-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/captains-chair-knee-raise-start.webp",
+   "peak": "/media/repdb/flat/captains-chair-knee-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:captains-chair-leg-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/captains-chair-leg-raise-start.webp",
+   "peak": "/media/repdb/flat/captains-chair-leg-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cat-cow": {
+   "kind": "image",
+   "url": "/media/repdb/flat/cat-cow-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cat-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/cat-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:chair-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/chair-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cheat-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/cheat-curl-start.webp",
+   "peak": "/media/repdb/flat/cheat-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:chest-press-machine": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/chest-press-machine-start.webp",
+   "peak": "/media/repdb/flat/chest-press-machine-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:chest-supported-db-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/chest-supported-db-row-start.webp",
+   "peak": "/media/repdb/flat/chest-supported-db-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:chest-supported-dumbbell-shrug": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/chest-supported-dumbbell-shrug-start.webp",
+   "peak": "/media/repdb/flat/chest-supported-dumbbell-shrug-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:chest-supported-kettlebell-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/chest-supported-kettlebell-row-start.webp",
+   "peak": "/media/repdb/flat/chest-supported-kettlebell-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:chest-supported-machine-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/chest-supported-machine-row-start.webp",
+   "peak": "/media/repdb/flat/chest-supported-machine-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:chest-supported-smith-machine-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/chest-supported-smith-machine-row-start.webp",
+   "peak": "/media/repdb/flat/chest-supported-smith-machine-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:childs-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/childs-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:chin-tuck-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/chin-tuck-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:chin-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/chin-ups-start.webp",
+   "peak": "/media/repdb/flat/chin-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:clamshells": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/clamshells-start.webp",
+   "peak": "/media/repdb/flat/clamshells-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:clamshells-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/clamshells-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:clap-push-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/clap-push-ups-start.webp",
+   "peak": "/media/repdb/flat/clap-push-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:clean": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/clean-start.webp",
+   "peak": "/media/repdb/flat/clean-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:clean-and-jerk": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/clean-and-jerk-start.webp",
+   "peak": "/media/repdb/flat/clean-and-jerk-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:close-grip-barbell-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/close-grip-barbell-curl-start.webp",
+   "peak": "/media/repdb/flat/close-grip-barbell-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:close-grip-bench-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/close-grip-bench-press-start.webp",
+   "peak": "/media/repdb/flat/close-grip-bench-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:close-grip-db-bench-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/close-grip-db-bench-press-start.webp",
+   "peak": "/media/repdb/flat/close-grip-db-bench-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:close-grip-ez-bar-bench-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/close-grip-ez-bar-bench-press-start.webp",
+   "peak": "/media/repdb/flat/close-grip-ez-bar-bench-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:close-grip-ez-bar-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/close-grip-ez-bar-curl-start.webp",
+   "peak": "/media/repdb/flat/close-grip-ez-bar-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:close-grip-incline-bench": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/close-grip-incline-bench-start.webp",
+   "peak": "/media/repdb/flat/close-grip-incline-bench-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:close-grip-lat-pulldown": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/close-grip-lat-pulldown-start.webp",
+   "peak": "/media/repdb/flat/close-grip-lat-pulldown-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:close-grip-pull-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/close-grip-pull-ups-start.webp",
+   "peak": "/media/repdb/flat/close-grip-pull-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:close-grip-push-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/close-grip-push-ups-start.webp",
+   "peak": "/media/repdb/flat/close-grip-push-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:close-stance-leg-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/close-stance-leg-press-start.webp",
+   "peak": "/media/repdb/flat/close-stance-leg-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cobra-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/cobra-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cocoons": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/cocoons-start.webp",
+   "peak": "/media/repdb/flat/cocoons-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:commando-pull-up": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/commando-pull-up-start.webp",
+   "peak": "/media/repdb/flat/commando-pull-up-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:concentration-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/concentration-curl-start.webp",
+   "peak": "/media/repdb/flat/concentration-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:copenhagen-plank": {
+   "kind": "image",
+   "url": "/media/repdb/flat/copenhagen-plank-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:copenhagen-plank-raises": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/copenhagen-plank-raises-start.webp",
+   "peak": "/media/repdb/flat/copenhagen-plank-raises-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cossack-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/cossack-squat-start.webp",
+   "peak": "/media/repdb/flat/cossack-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cow-face-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/cow-face-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:crab-dips": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/crab-dips-start.webp",
+   "peak": "/media/repdb/flat/crab-dips-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:crescent-lunge": {
+   "kind": "image",
+   "url": "/media/repdb/flat/crescent-lunge-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cross-body-crunch": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/cross-body-crunch-start.webp",
+   "peak": "/media/repdb/flat/cross-body-crunch-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cross-body-hammer-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/cross-body-hammer-curl-start.webp",
+   "peak": "/media/repdb/flat/cross-body-hammer-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cross-body-shoulder-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/cross-body-shoulder-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:crow-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/crow-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:crunches": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/crunches-start.webp",
+   "peak": "/media/repdb/flat/crunches-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:cycling": {
+   "kind": "image",
+   "url": "/media/repdb/flat/cycling-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dancer-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/dancer-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:db-bench-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/db-bench-press-start.webp",
+   "peak": "/media/repdb/flat/db-bench-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:db-fly": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/db-fly-start.webp",
+   "peak": "/media/repdb/flat/db-fly-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:db-goblet-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/db-goblet-squat-start.webp",
+   "peak": "/media/repdb/flat/db-goblet-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:db-kickstand-deadlift": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/db-kickstand-deadlift-start.webp",
+   "peak": "/media/repdb/flat/db-kickstand-deadlift-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:db-lunge": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/db-lunge-start.webp",
+   "peak": "/media/repdb/flat/db-lunge-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:db-overhead-carry": {
+   "kind": "image",
+   "url": "/media/repdb/flat/db-overhead-carry-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:db-preacher-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/db-preacher-curl-start.webp",
+   "peak": "/media/repdb/flat/db-preacher-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:db-pullover": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/db-pullover-start.webp",
+   "peak": "/media/repdb/flat/db-pullover-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:db-reverse-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/db-reverse-curl-start.webp",
+   "peak": "/media/repdb/flat/db-reverse-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:db-reverse-wrist-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/db-reverse-wrist-curl-start.webp",
+   "peak": "/media/repdb/flat/db-reverse-wrist-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:db-shrug": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/db-shrug-start.webp",
+   "peak": "/media/repdb/flat/db-shrug-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:db-skull-crusher": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/db-skull-crusher-start.webp",
+   "peak": "/media/repdb/flat/db-skull-crusher-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:db-somersault-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/db-somersault-squat-start.webp",
+   "peak": "/media/repdb/flat/db-somersault-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:db-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/db-squat-start.webp",
+   "peak": "/media/repdb/flat/db-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:db-step-up-to-balance": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/db-step-up-to-balance-start.webp",
+   "peak": "/media/repdb/flat/db-step-up-to-balance-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:db-sumo-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/db-sumo-squat-start.webp",
+   "peak": "/media/repdb/flat/db-sumo-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:db-svend-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/db-svend-press-start.webp",
+   "peak": "/media/repdb/flat/db-svend-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dead-bug": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dead-bug-start.webp",
+   "peak": "/media/repdb/flat/dead-bug-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dead-bug-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/dead-bug-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dead-hang": {
+   "kind": "image",
+   "url": "/media/repdb/flat/dead-hang-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:deadlift": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/deadlift-start.webp",
+   "peak": "/media/repdb/flat/deadlift-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:decline-bench-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/decline-bench-press-start.webp",
+   "peak": "/media/repdb/flat/decline-bench-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:decline-bench-press-barbell": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/decline-bench-press-barbell-start.webp",
+   "peak": "/media/repdb/flat/decline-bench-press-barbell-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:decline-bench-press-ez-bar": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/decline-bench-press-ez-bar-start.webp",
+   "peak": "/media/repdb/flat/decline-bench-press-ez-bar-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:decline-crunch": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/decline-crunch-start.webp",
+   "peak": "/media/repdb/flat/decline-crunch-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:decline-db-fly": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/decline-db-fly-start.webp",
+   "peak": "/media/repdb/flat/decline-db-fly-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:decline-push-up": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/decline-push-up-start.webp",
+   "peak": "/media/repdb/flat/decline-push-up-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:deep-squat-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/deep-squat-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:deficit-deadlift": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/deficit-deadlift-start.webp",
+   "peak": "/media/repdb/flat/deficit-deadlift-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:deficit-push-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/deficit-push-ups-start.webp",
+   "peak": "/media/repdb/flat/deficit-push-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:diamond-push-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/diamond-push-ups-start.webp",
+   "peak": "/media/repdb/flat/diamond-push-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dips": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dips-start.webp",
+   "peak": "/media/repdb/flat/dips-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dolphin-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/dolphin-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:donkey-calf-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/donkey-calf-raise-start.webp",
+   "peak": "/media/repdb/flat/donkey-calf-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:doorway-chest-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/doorway-chest-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:double-db-kickstand-deadlift": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/double-db-kickstand-deadlift-start.webp",
+   "peak": "/media/repdb/flat/double-db-kickstand-deadlift-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:double-db-overhead-carry": {
+   "kind": "image",
+   "url": "/media/repdb/flat/double-db-overhead-carry-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:double-kettlebell-bicep-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/double-kettlebell-bicep-curl-start.webp",
+   "peak": "/media/repdb/flat/double-kettlebell-bicep-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:double-kettlebell-clean": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/double-kettlebell-clean-start.webp",
+   "peak": "/media/repdb/flat/double-kettlebell-clean-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:double-kettlebell-clean-and-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/double-kettlebell-clean-and-press-start.webp",
+   "peak": "/media/repdb/flat/double-kettlebell-clean-and-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:double-kettlebell-dead-clean": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/double-kettlebell-dead-clean-start.webp",
+   "peak": "/media/repdb/flat/double-kettlebell-dead-clean-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:double-kettlebell-dead-split-snatch": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/double-kettlebell-dead-split-snatch-start.webp",
+   "peak": "/media/repdb/flat/double-kettlebell-dead-split-snatch-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:double-kettlebell-jerk": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/double-kettlebell-jerk-start.webp",
+   "peak": "/media/repdb/flat/double-kettlebell-jerk-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:double-kettlebell-overhead-carry": {
+   "kind": "image",
+   "url": "/media/repdb/flat/double-kettlebell-overhead-carry-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:double-kettlebell-overhead-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/double-kettlebell-overhead-press-start.webp",
+   "peak": "/media/repdb/flat/double-kettlebell-overhead-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:double-kettlebell-push-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/double-kettlebell-push-press-start.webp",
+   "peak": "/media/repdb/flat/double-kettlebell-push-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:double-kettlebell-rear-delt-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/double-kettlebell-rear-delt-row-start.webp",
+   "peak": "/media/repdb/flat/double-kettlebell-rear-delt-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:double-kettlebell-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/double-kettlebell-row-start.webp",
+   "peak": "/media/repdb/flat/double-kettlebell-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:double-kettlebell-split-jerk": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/double-kettlebell-split-jerk-start.webp",
+   "peak": "/media/repdb/flat/double-kettlebell-split-jerk-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:double-kettlebell-swing-snatch": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/double-kettlebell-swing-snatch-start.webp",
+   "peak": "/media/repdb/flat/double-kettlebell-swing-snatch-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:downward-dog": {
+   "kind": "image",
+   "url": "/media/repdb/flat/downward-dog-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:downward-dog-knee-tuck": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/downward-dog-knee-tuck-start.webp",
+   "peak": "/media/repdb/flat/downward-dog-knee-tuck-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:downward-dog-pedal": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/downward-dog-pedal-start.webp",
+   "peak": "/media/repdb/flat/downward-dog-pedal-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:downward-dog-to-knee-drive": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/downward-dog-to-knee-drive-start.webp",
+   "peak": "/media/repdb/flat/downward-dog-to-knee-drive-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:downward-dog-to-low-lunge": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/downward-dog-to-low-lunge-start.webp",
+   "peak": "/media/repdb/flat/downward-dog-to-low-lunge-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:downward-dog-to-plank": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/downward-dog-to-plank-start.webp",
+   "peak": "/media/repdb/flat/downward-dog-to-plank-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:downward-dog-to-upward-dog": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/downward-dog-to-upward-dog-start.webp",
+   "peak": "/media/repdb/flat/downward-dog-to-upward-dog-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:drag-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/drag-curl-start.webp",
+   "peak": "/media/repdb/flat/drag-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dragon-flag": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dragon-flag-start.webp",
+   "peak": "/media/repdb/flat/dragon-flag-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dumbbell-bench-pull": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dumbbell-bench-pull-start.webp",
+   "peak": "/media/repdb/flat/dumbbell-bench-pull-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dumbbell-calf-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dumbbell-calf-raise-start.webp",
+   "peak": "/media/repdb/flat/dumbbell-calf-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dumbbell-clean-and-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dumbbell-clean-and-press-start.webp",
+   "peak": "/media/repdb/flat/dumbbell-clean-and-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dumbbell-curl-and-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dumbbell-curl-and-press-start.webp",
+   "peak": "/media/repdb/flat/dumbbell-curl-and-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dumbbell-deadlift": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dumbbell-deadlift-start.webp",
+   "peak": "/media/repdb/flat/dumbbell-deadlift-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dumbbell-face-pull": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dumbbell-face-pull-start.webp",
+   "peak": "/media/repdb/flat/dumbbell-face-pull-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dumbbell-farmers-walk": {
+   "kind": "image",
+   "url": "/media/repdb/flat/dumbbell-farmers-walk-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dumbbell-floor-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dumbbell-floor-press-start.webp",
+   "peak": "/media/repdb/flat/dumbbell-floor-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dumbbell-front-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dumbbell-front-raise-start.webp",
+   "peak": "/media/repdb/flat/dumbbell-front-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dumbbell-front-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dumbbell-front-squat-start.webp",
+   "peak": "/media/repdb/flat/dumbbell-front-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dumbbell-hip-thrust": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dumbbell-hip-thrust-start.webp",
+   "peak": "/media/repdb/flat/dumbbell-hip-thrust-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dumbbell-pistol-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dumbbell-pistol-squat-start.webp",
+   "peak": "/media/repdb/flat/dumbbell-pistol-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dumbbell-push-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dumbbell-push-press-start.webp",
+   "peak": "/media/repdb/flat/dumbbell-push-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dumbbell-reverse-fly": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dumbbell-reverse-fly-start.webp",
+   "peak": "/media/repdb/flat/dumbbell-reverse-fly-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dumbbell-romanian-deadlift": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dumbbell-romanian-deadlift-start.webp",
+   "peak": "/media/repdb/flat/dumbbell-romanian-deadlift-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dumbbell-shoulder-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dumbbell-shoulder-press-start.webp",
+   "peak": "/media/repdb/flat/dumbbell-shoulder-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dumbbell-side-bend": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dumbbell-side-bend-start.webp",
+   "peak": "/media/repdb/flat/dumbbell-side-bend-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dumbbell-snatch": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dumbbell-snatch-start.webp",
+   "peak": "/media/repdb/flat/dumbbell-snatch-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dumbbell-split-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dumbbell-split-squat-start.webp",
+   "peak": "/media/repdb/flat/dumbbell-split-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dumbbell-tricep-extension": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dumbbell-tricep-extension-start.webp",
+   "peak": "/media/repdb/flat/dumbbell-tricep-extension-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dumbbell-upright-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dumbbell-upright-row-start.webp",
+   "peak": "/media/repdb/flat/dumbbell-upright-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dumbbell-windmill": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dumbbell-windmill-start.webp",
+   "peak": "/media/repdb/flat/dumbbell-windmill-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:dumbbell-wrist-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/dumbbell-wrist-curl-start.webp",
+   "peak": "/media/repdb/flat/dumbbell-wrist-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:eagle-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/eagle-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:easy-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/easy-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:elliptical-trainer": {
+   "kind": "image",
+   "url": "/media/repdb/flat/elliptical-trainer-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:extended-side-angle": {
+   "kind": "image",
+   "url": "/media/repdb/flat/extended-side-angle-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ez-bar-bench-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/ez-bar-bench-press-start.webp",
+   "peak": "/media/repdb/flat/ez-bar-bench-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ez-bar-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/ez-bar-curl-start.webp",
+   "peak": "/media/repdb/flat/ez-bar-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ez-bar-front-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/ez-bar-front-raise-start.webp",
+   "peak": "/media/repdb/flat/ez-bar-front-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ez-bar-lying-tricep-extension": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/ez-bar-lying-tricep-extension-start.webp",
+   "peak": "/media/repdb/flat/ez-bar-lying-tricep-extension-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ez-bar-overhead-extension": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/ez-bar-overhead-extension-start.webp",
+   "peak": "/media/repdb/flat/ez-bar-overhead-extension-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ez-bar-pullover": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/ez-bar-pullover-start.webp",
+   "peak": "/media/repdb/flat/ez-bar-pullover-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ez-bar-reverse-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/ez-bar-reverse-curl-start.webp",
+   "peak": "/media/repdb/flat/ez-bar-reverse-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ez-bar-reverse-grip-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/ez-bar-reverse-grip-row-start.webp",
+   "peak": "/media/repdb/flat/ez-bar-reverse-grip-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ez-bar-romanian-deadlift": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/ez-bar-romanian-deadlift-start.webp",
+   "peak": "/media/repdb/flat/ez-bar-romanian-deadlift-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ez-bar-shrug": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/ez-bar-shrug-start.webp",
+   "peak": "/media/repdb/flat/ez-bar-shrug-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ez-bar-spider-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/ez-bar-spider-curl-start.webp",
+   "peak": "/media/repdb/flat/ez-bar-spider-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ez-bar-upright-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/ez-bar-upright-row-start.webp",
+   "peak": "/media/repdb/flat/ez-bar-upright-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ez-bar-wrist-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/ez-bar-wrist-curl-start.webp",
+   "peak": "/media/repdb/flat/ez-bar-wrist-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:face-pull": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/face-pull-start.webp",
+   "peak": "/media/repdb/flat/face-pull-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:fire-hydrant": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/fire-hydrant-start.webp",
+   "peak": "/media/repdb/flat/fire-hydrant-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:fish-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/fish-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:flexed-arm-hang": {
+   "kind": "image",
+   "url": "/media/repdb/flat/flexed-arm-hang-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:floor-ez-bar-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/floor-ez-bar-press-start.webp",
+   "peak": "/media/repdb/flat/floor-ez-bar-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:floor-kettlebell-pullover": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/floor-kettlebell-pullover-start.webp",
+   "peak": "/media/repdb/flat/floor-kettlebell-pullover-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:floor-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/floor-press-start.webp",
+   "peak": "/media/repdb/flat/floor-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:flutter-kicks": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/flutter-kicks-start.webp",
+   "peak": "/media/repdb/flat/flutter-kicks-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:frog-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/frog-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:front-lever": {
+   "kind": "image",
+   "url": "/media/repdb/flat/front-lever-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:front-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/front-squat-start.webp",
+   "peak": "/media/repdb/flat/front-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:garland-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/garland-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:glute-bridge": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/glute-bridge-start.webp",
+   "peak": "/media/repdb/flat/glute-bridge-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:glute-bridge-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/glute-bridge-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:glute-kickback": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/glute-kickback-start.webp",
+   "peak": "/media/repdb/flat/glute-kickback-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:glute-kickback-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/glute-kickback-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:goblet-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/goblet-squat-start.webp",
+   "peak": "/media/repdb/flat/goblet-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:good-morning": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/good-morning-start.webp",
+   "peak": "/media/repdb/flat/good-morning-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:hack-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/hack-squat-start.webp",
+   "peak": "/media/repdb/flat/hack-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:hack-squat-calf-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/hack-squat-calf-raise-start.webp",
+   "peak": "/media/repdb/flat/hack-squat-calf-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:half-kneeling-hip-flexor-rock": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/half-kneeling-hip-flexor-rock-start.webp",
+   "peak": "/media/repdb/flat/half-kneeling-hip-flexor-rock-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:half-moon-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/half-moon-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:hammer-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/hammer-curl-start.webp",
+   "peak": "/media/repdb/flat/hammer-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:handstand-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/handstand-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:handstand-push-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/handstand-push-ups-start.webp",
+   "peak": "/media/repdb/flat/handstand-push-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:hang-clean": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/hang-clean-start.webp",
+   "peak": "/media/repdb/flat/hang-clean-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:hang-power-clean": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/hang-power-clean-start.webp",
+   "peak": "/media/repdb/flat/hang-power-clean-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:hang-snatch": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/hang-snatch-start.webp",
+   "peak": "/media/repdb/flat/hang-snatch-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:hanging-knee-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/hanging-knee-raise-start.webp",
+   "peak": "/media/repdb/flat/hanging-knee-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:hanging-l-sit": {
+   "kind": "image",
+   "url": "/media/repdb/flat/hanging-l-sit-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:hanging-leg-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/hanging-leg-raise-start.webp",
+   "peak": "/media/repdb/flat/hanging-leg-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:hanging-pike": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/hanging-pike-start.webp",
+   "peak": "/media/repdb/flat/hanging-pike-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:hanging-tuck-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/hanging-tuck-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:happy-baby": {
+   "kind": "image",
+   "url": "/media/repdb/flat/happy-baby-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:head-to-knee-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/head-to-knee-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:heel-elevated-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/heel-elevated-squat-start.webp",
+   "peak": "/media/repdb/flat/heel-elevated-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:heel-flicks": {
+   "kind": "image",
+   "url": "/media/repdb/flat/heel-flicks-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:heel-to-toe-walk": {
+   "kind": "image",
+   "url": "/media/repdb/flat/heel-to-toe-walk-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:heel-touches": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/heel-touches-start.webp",
+   "peak": "/media/repdb/flat/heel-touches-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:hero-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/hero-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:hex-bar-deadlift": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/hex-bar-deadlift-start.webp",
+   "peak": "/media/repdb/flat/hex-bar-deadlift-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:high-foot-leg-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/high-foot-leg-press-start.webp",
+   "peak": "/media/repdb/flat/high-foot-leg-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:high-knees": {
+   "kind": "image",
+   "url": "/media/repdb/flat/high-knees-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:high-plank": {
+   "kind": "image",
+   "url": "/media/repdb/flat/high-plank-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:hip-abduction": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/hip-abduction-start.webp",
+   "peak": "/media/repdb/flat/hip-abduction-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:hip-adduction": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/hip-adduction-start.webp",
+   "peak": "/media/repdb/flat/hip-adduction-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:hip-thrust": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/hip-thrust-start.webp",
+   "peak": "/media/repdb/flat/hip-thrust-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:hollow-body-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/hollow-body-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:horizontal-leg-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/horizontal-leg-press-start.webp",
+   "peak": "/media/repdb/flat/horizontal-leg-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:human-flag": {
+   "kind": "image",
+   "url": "/media/repdb/flat/human-flag-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:hyperextension-hold-bench": {
+   "kind": "image",
+   "url": "/media/repdb/flat/hyperextension-hold-bench-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:inchworm": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/inchworm-start.webp",
+   "peak": "/media/repdb/flat/inchworm-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:incline-bench-ez-bar-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/incline-bench-ez-bar-press-start.webp",
+   "peak": "/media/repdb/flat/incline-bench-ez-bar-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:incline-bench-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/incline-bench-press-start.webp",
+   "peak": "/media/repdb/flat/incline-bench-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:incline-db-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/incline-db-curl-start.webp",
+   "peak": "/media/repdb/flat/incline-db-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:incline-db-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/incline-db-press-start.webp",
+   "peak": "/media/repdb/flat/incline-db-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:incline-dumbbell-fly": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/incline-dumbbell-fly-start.webp",
+   "peak": "/media/repdb/flat/incline-dumbbell-fly-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:incline-hammer-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/incline-hammer-curl-start.webp",
+   "peak": "/media/repdb/flat/incline-hammer-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:incline-plank-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/incline-plank-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:incline-push-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/incline-push-ups-start.webp",
+   "peak": "/media/repdb/flat/incline-push-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:incline-treadmill-walk": {
+   "kind": "image",
+   "url": "/media/repdb/flat/incline-treadmill-walk-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:inverted-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/inverted-row-start.webp",
+   "peak": "/media/repdb/flat/inverted-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:isometric-neck-side": {
+   "kind": "image",
+   "url": "/media/repdb/flat/isometric-neck-side-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:isometric-split-squat": {
+   "kind": "image",
+   "url": "/media/repdb/flat/isometric-split-squat-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:jackknife-sit-up": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/jackknife-sit-up-start.webp",
+   "peak": "/media/repdb/flat/jackknife-sit-up-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:jefferson-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/jefferson-curl-start.webp",
+   "peak": "/media/repdb/flat/jefferson-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:jump-rope": {
+   "kind": "image",
+   "url": "/media/repdb/flat/jump-rope-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:jump-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/jump-squat-start.webp",
+   "peak": "/media/repdb/flat/jump-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:jumping-jacks": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/jumping-jacks-start.webp",
+   "peak": "/media/repdb/flat/jumping-jacks-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kb-step-up-to-balance": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kb-step-up-to-balance-start.webp",
+   "peak": "/media/repdb/flat/kb-step-up-to-balance-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-bottoms-up-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/kettlebell-bottoms-up-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-bulgarian-split-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-bulgarian-split-squat-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-bulgarian-split-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-close-grip-floor-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-close-grip-floor-press-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-close-grip-floor-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-concentration-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-concentration-curl-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-concentration-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-curl-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-curl-iso-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/kettlebell-curl-iso-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-deadlift": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-deadlift-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-deadlift-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-farmers-walk": {
+   "kind": "image",
+   "url": "/media/repdb/flat/kettlebell-farmers-walk-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-floor-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-floor-press-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-floor-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-goblet-lunge": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-goblet-lunge-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-goblet-lunge-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-halo": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-halo-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-halo-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-hammer-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-hammer-curl-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-hammer-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-hip-thrust": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-hip-thrust-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-hip-thrust-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-kickstand-deadlift": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-kickstand-deadlift-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-kickstand-deadlift-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-lunge-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-lunge-press-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-lunge-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-offset-reverse-lunge-and-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-offset-reverse-lunge-and-press-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-offset-reverse-lunge-and-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-overhead-carry": {
+   "kind": "image",
+   "url": "/media/repdb/flat/kettlebell-overhead-carry-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-overhead-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/kettlebell-overhead-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-overhead-tricep-extension": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-overhead-tricep-extension-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-overhead-tricep-extension-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-pistol-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-pistol-squat-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-pistol-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-pullover": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-pullover-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-pullover-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-rack-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/kettlebell-rack-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-reverse-lunge": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-reverse-lunge-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-reverse-lunge-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-reverse-wrist-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-reverse-wrist-curl-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-reverse-wrist-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-rotational-lunge": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-rotational-lunge-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-rotational-lunge-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-russian-twist": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-russian-twist-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-russian-twist-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-shrug": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-shrug-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-shrug-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-single-leg-deadlift": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-single-leg-deadlift-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-single-leg-deadlift-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-skull-crusher": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-skull-crusher-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-skull-crusher-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-squat-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-sumo-deadlift": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-sumo-deadlift-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-sumo-deadlift-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-sumo-high-pull": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-sumo-high-pull-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-sumo-high-pull-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-svend-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-svend-press-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-svend-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-swing": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-swing-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-swing-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-swing-clean": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-swing-clean-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-swing-clean-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-tibialis-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-tibialis-raise-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-tibialis-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-turkish-get-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-turkish-get-ups-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-turkish-get-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-windmills": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-windmills-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-windmills-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kettlebell-wrist-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kettlebell-wrist-curl-start.webp",
+   "peak": "/media/repdb/flat/kettlebell-wrist-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:knee-push-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/knee-push-ups-start.webp",
+   "peak": "/media/repdb/flat/knee-push-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:knee-to-chest-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/knee-to-chest-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kneeling-cable-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/kneeling-cable-row-start.webp",
+   "peak": "/media/repdb/flat/kneeling-cable-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kneeling-hip-flexor-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/kneeling-hip-flexor-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:kneeling-wrist-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/kneeling-wrist-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:l-sit": {
+   "kind": "image",
+   "url": "/media/repdb/flat/l-sit-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:landmine-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/landmine-press-start.webp",
+   "peak": "/media/repdb/flat/landmine-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:landmine-single-arm-overhead-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/landmine-single-arm-overhead-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:lat-pulldown": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/lat-pulldown-start.webp",
+   "peak": "/media/repdb/flat/lat-pulldown-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:lateral-leg-swing": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/lateral-leg-swing-start.webp",
+   "peak": "/media/repdb/flat/lateral-leg-swing-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:lateral-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/lateral-raise-start.webp",
+   "peak": "/media/repdb/flat/lateral-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:lean-back-90-90-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/lean-back-90-90-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:leg-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/leg-curl-start.webp",
+   "peak": "/media/repdb/flat/leg-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:leg-extension": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/leg-extension-start.webp",
+   "peak": "/media/repdb/flat/leg-extension-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:leg-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/leg-press-start.webp",
+   "peak": "/media/repdb/flat/leg-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:leg-swing-front-to-back": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/leg-swing-front-to-back-start.webp",
+   "peak": "/media/repdb/flat/leg-swing-front-to-back-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:legs-up-the-wall": {
+   "kind": "image",
+   "url": "/media/repdb/flat/legs-up-the-wall-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:lizard-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/lizard-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:locust-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/locust-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:low-lunge": {
+   "kind": "image",
+   "url": "/media/repdb/flat/low-lunge-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:low-lunge-to-half-split": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/low-lunge-to-half-split-start.webp",
+   "peak": "/media/repdb/flat/low-lunge-to-half-split-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:lunge": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/lunge-start.webp",
+   "peak": "/media/repdb/flat/lunge-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:lying-leg-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/lying-leg-raise-start.webp",
+   "peak": "/media/repdb/flat/lying-leg-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:lying-quad-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/lying-quad-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:lying-tricep-extension": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/lying-tricep-extension-start.webp",
+   "peak": "/media/repdb/flat/lying-tricep-extension-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:machine-back-extension": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/machine-back-extension-start.webp",
+   "peak": "/media/repdb/flat/machine-back-extension-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:machine-bicep-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/machine-bicep-curl-start.webp",
+   "peak": "/media/repdb/flat/machine-bicep-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:machine-calf-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/machine-calf-raise-start.webp",
+   "peak": "/media/repdb/flat/machine-calf-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:machine-chest-fly": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/machine-chest-fly-start.webp",
+   "peak": "/media/repdb/flat/machine-chest-fly-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:machine-preacher-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/machine-preacher-curl-start.webp",
+   "peak": "/media/repdb/flat/machine-preacher-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:machine-reverse-fly": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/machine-reverse-fly-start.webp",
+   "peak": "/media/repdb/flat/machine-reverse-fly-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:machine-seated-crunch": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/machine-seated-crunch-start.webp",
+   "peak": "/media/repdb/flat/machine-seated-crunch-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:machine-shoulder-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/machine-shoulder-press-start.webp",
+   "peak": "/media/repdb/flat/machine-shoulder-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:machine-triceps-extension": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/machine-triceps-extension-start.webp",
+   "peak": "/media/repdb/flat/machine-triceps-extension-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:medicine-ball-side-throw": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/medicine-ball-side-throw-start.webp",
+   "peak": "/media/repdb/flat/medicine-ball-side-throw-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:medicine-ball-slam": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/medicine-ball-slam-start.webp",
+   "peak": "/media/repdb/flat/medicine-ball-slam-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:mountain-climbers": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/mountain-climbers-start.webp",
+   "peak": "/media/repdb/flat/mountain-climbers-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:mountain-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/mountain-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:muscle-snatch": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/muscle-snatch-start.webp",
+   "peak": "/media/repdb/flat/muscle-snatch-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:muscle-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/muscle-ups-start.webp",
+   "peak": "/media/repdb/flat/muscle-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:neck-side-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/neck-side-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:negative-pull-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/negative-pull-ups-start.webp",
+   "peak": "/media/repdb/flat/negative-pull-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:neutral-grip-pull-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/neutral-grip-pull-ups-start.webp",
+   "peak": "/media/repdb/flat/neutral-grip-pull-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:nordic-hamstring-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/nordic-hamstring-curl-start.webp",
+   "peak": "/media/repdb/flat/nordic-hamstring-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ohp": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/ohp-start.webp",
+   "peak": "/media/repdb/flat/ohp-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:one-arm-dumbbell-preacher-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/one-arm-dumbbell-preacher-curl-start.webp",
+   "peak": "/media/repdb/flat/one-arm-dumbbell-preacher-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:one-arm-dumbbell-push-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/one-arm-dumbbell-push-press-start.webp",
+   "peak": "/media/repdb/flat/one-arm-dumbbell-push-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:one-arm-dumbbell-shoulder-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/one-arm-dumbbell-shoulder-press-start.webp",
+   "peak": "/media/repdb/flat/one-arm-dumbbell-shoulder-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:one-arm-dumbbell-swing": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/one-arm-dumbbell-swing-start.webp",
+   "peak": "/media/repdb/flat/one-arm-dumbbell-swing-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:one-arm-kettlebell-bicep-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/one-arm-kettlebell-bicep-curl-start.webp",
+   "peak": "/media/repdb/flat/one-arm-kettlebell-bicep-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:one-arm-kettlebell-bottoms-up-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/one-arm-kettlebell-bottoms-up-press-start.webp",
+   "peak": "/media/repdb/flat/one-arm-kettlebell-bottoms-up-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:one-arm-kettlebell-floor-glute-bridge-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/one-arm-kettlebell-floor-glute-bridge-press-start.webp",
+   "peak": "/media/repdb/flat/one-arm-kettlebell-floor-glute-bridge-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:one-arm-kettlebell-floor-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/one-arm-kettlebell-floor-press-start.webp",
+   "peak": "/media/repdb/flat/one-arm-kettlebell-floor-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:one-arm-kettlebell-front-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/one-arm-kettlebell-front-squat-start.webp",
+   "peak": "/media/repdb/flat/one-arm-kettlebell-front-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:one-arm-kettlebell-push-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/one-arm-kettlebell-push-press-start.webp",
+   "peak": "/media/repdb/flat/one-arm-kettlebell-push-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:one-arm-kettlebell-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/one-arm-kettlebell-row-start.webp",
+   "peak": "/media/repdb/flat/one-arm-kettlebell-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:one-arm-kettlebell-shoulder-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/one-arm-kettlebell-shoulder-press-start.webp",
+   "peak": "/media/repdb/flat/one-arm-kettlebell-shoulder-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:one-arm-kettlebell-swing": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/one-arm-kettlebell-swing-start.webp",
+   "peak": "/media/repdb/flat/one-arm-kettlebell-swing-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:one-arm-kettlebell-tricep-kickback": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/one-arm-kettlebell-tricep-kickback-start.webp",
+   "peak": "/media/repdb/flat/one-arm-kettlebell-tricep-kickback-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:one-arm-landmine-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/one-arm-landmine-press-start.webp",
+   "peak": "/media/repdb/flat/one-arm-landmine-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:one-arm-lat-pulldown": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/one-arm-lat-pulldown-start.webp",
+   "peak": "/media/repdb/flat/one-arm-lat-pulldown-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:one-arm-seated-cable-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/one-arm-seated-cable-row-start.webp",
+   "peak": "/media/repdb/flat/one-arm-seated-cable-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:one-arm-single-leg-dumbbell-romanian-deadlift": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/one-arm-single-leg-dumbbell-romanian-deadlift-start.webp",
+   "peak": "/media/repdb/flat/one-arm-single-leg-dumbbell-romanian-deadlift-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:one-arm-single-leg-kettlebell-romanian-deadlift": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/one-arm-single-leg-kettlebell-romanian-deadlift-start.webp",
+   "peak": "/media/repdb/flat/one-arm-single-leg-kettlebell-romanian-deadlift-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:overhead-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/overhead-squat-start.webp",
+   "peak": "/media/repdb/flat/overhead-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:overhead-tricep-extension": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/overhead-tricep-extension-start.webp",
+   "peak": "/media/repdb/flat/overhead-tricep-extension-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:overhead-triceps-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/overhead-triceps-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:pause-deadlift": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/pause-deadlift-start.webp",
+   "peak": "/media/repdb/flat/pause-deadlift-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:pause-pull-up": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/pause-pull-up-start.webp",
+   "peak": "/media/repdb/flat/pause-pull-up-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:pause-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/pause-squat-start.webp",
+   "peak": "/media/repdb/flat/pause-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:paused-bench-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/paused-bench-press-start.webp",
+   "peak": "/media/repdb/flat/paused-bench-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:paused-incline-bench-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/paused-incline-bench-press-start.webp",
+   "peak": "/media/repdb/flat/paused-incline-bench-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:paused-ohp": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/paused-ohp-start.webp",
+   "peak": "/media/repdb/flat/paused-ohp-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:pec-deck": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/pec-deck-start.webp",
+   "peak": "/media/repdb/flat/pec-deck-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:pendlay-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/pendlay-row-start.webp",
+   "peak": "/media/repdb/flat/pendlay-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:pigeon-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/pigeon-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:pike-push-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/pike-push-ups-start.webp",
+   "peak": "/media/repdb/flat/pike-push-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:pilates-kneeling-side-kick": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/pilates-kneeling-side-kick-start.webp",
+   "peak": "/media/repdb/flat/pilates-kneeling-side-kick-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:pilates-leg-pull-back": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/pilates-leg-pull-back-start.webp",
+   "peak": "/media/repdb/flat/pilates-leg-pull-back-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:pilates-leg-pull-front": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/pilates-leg-pull-front-start.webp",
+   "peak": "/media/repdb/flat/pilates-leg-pull-front-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:pilates-roll-down": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/pilates-roll-down-start.webp",
+   "peak": "/media/repdb/flat/pilates-roll-down-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:pilates-roll-over": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/pilates-roll-over-start.webp",
+   "peak": "/media/repdb/flat/pilates-roll-over-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:pilates-saw": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/pilates-saw-start.webp",
+   "peak": "/media/repdb/flat/pilates-saw-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:pilates-side-bend": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/pilates-side-bend-start.webp",
+   "peak": "/media/repdb/flat/pilates-side-bend-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:pilates-spine-stretch-forward": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/pilates-spine-stretch-forward-start.webp",
+   "peak": "/media/repdb/flat/pilates-spine-stretch-forward-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:pilates-spine-twist": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/pilates-spine-twist-start.webp",
+   "peak": "/media/repdb/flat/pilates-spine-twist-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:pistol-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/pistol-squat-start.webp",
+   "peak": "/media/repdb/flat/pistol-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:planche": {
+   "kind": "image",
+   "url": "/media/repdb/flat/planche-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:planche-lean-floor": {
+   "kind": "image",
+   "url": "/media/repdb/flat/planche-lean-floor-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:plank": {
+   "kind": "image",
+   "url": "/media/repdb/flat/plank-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:plank-knee-tuck": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/plank-knee-tuck-start.webp",
+   "peak": "/media/repdb/flat/plank-knee-tuck-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:plate-loaded-donkey-calf-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/plate-loaded-donkey-calf-raise-start.webp",
+   "peak": "/media/repdb/flat/plate-loaded-donkey-calf-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:plate-loaded-glute-drive": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/plate-loaded-glute-drive-start.webp",
+   "peak": "/media/repdb/flat/plate-loaded-glute-drive-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:plate-loaded-lateral-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/plate-loaded-lateral-raise-start.webp",
+   "peak": "/media/repdb/flat/plate-loaded-lateral-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:plate-loaded-seated-dip-machine": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/plate-loaded-seated-dip-machine-start.webp",
+   "peak": "/media/repdb/flat/plate-loaded-seated-dip-machine-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:plate-loaded-shrug": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/plate-loaded-shrug-start.webp",
+   "peak": "/media/repdb/flat/plate-loaded-shrug-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:plate-pinch": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/plate-pinch-start.webp",
+   "peak": "/media/repdb/flat/plate-pinch-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:plate-pullover": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/plate-pullover-start.webp",
+   "peak": "/media/repdb/flat/plate-pullover-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:plow-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/plow-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:plyo-lunge": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/plyo-lunge-start.webp",
+   "peak": "/media/repdb/flat/plyo-lunge-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:plyo-push-up": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/plyo-push-up-start.webp",
+   "peak": "/media/repdb/flat/plyo-push-up-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:preacher-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/preacher-curl-start.webp",
+   "peak": "/media/repdb/flat/preacher-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:preacher-hammer-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/preacher-hammer-curl-start.webp",
+   "peak": "/media/repdb/flat/preacher-hammer-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:pseudo-planche-push-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/pseudo-planche-push-ups-start.webp",
+   "peak": "/media/repdb/flat/pseudo-planche-push-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:pull-up": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/pull-up-start.webp",
+   "peak": "/media/repdb/flat/pull-up-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:puppy-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/puppy-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:push-jerk": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/push-jerk-start.webp",
+   "peak": "/media/repdb/flat/push-jerk-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:push-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/push-press-start.webp",
+   "peak": "/media/repdb/flat/push-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:push-up": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/push-up-start.webp",
+   "peak": "/media/repdb/flat/push-up-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:pyramid-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/pyramid-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:rack-pull": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/rack-pull-start.webp",
+   "peak": "/media/repdb/flat/rack-pull-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:rear-delt-fly": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/rear-delt-fly-start.webp",
+   "peak": "/media/repdb/flat/rear-delt-fly-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:reclined-butterfly": {
+   "kind": "image",
+   "url": "/media/repdb/flat/reclined-butterfly-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:renegade-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/renegade-row-start.webp",
+   "peak": "/media/repdb/flat/renegade-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:reverse-crunches": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/reverse-crunches-start.webp",
+   "peak": "/media/repdb/flat/reverse-crunches-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:reverse-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/reverse-curl-start.webp",
+   "peak": "/media/repdb/flat/reverse-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:reverse-grip-bent-over-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/reverse-grip-bent-over-row-start.webp",
+   "peak": "/media/repdb/flat/reverse-grip-bent-over-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:reverse-grip-lat-pulldown": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/reverse-grip-lat-pulldown-start.webp",
+   "peak": "/media/repdb/flat/reverse-grip-lat-pulldown-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:reverse-lunge": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/reverse-lunge-start.webp",
+   "peak": "/media/repdb/flat/reverse-lunge-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:reverse-nordic-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/reverse-nordic-curl-start.webp",
+   "peak": "/media/repdb/flat/reverse-nordic-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:reverse-plank": {
+   "kind": "image",
+   "url": "/media/repdb/flat/reverse-plank-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:reverse-plank-dips": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/reverse-plank-dips-start.webp",
+   "peak": "/media/repdb/flat/reverse-plank-dips-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:reverse-tabletop-hip-pulses": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/reverse-tabletop-hip-pulses-start.webp",
+   "peak": "/media/repdb/flat/reverse-tabletop-hip-pulses-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:reverse-tabletop-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/reverse-tabletop-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:revolved-chair-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/revolved-chair-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:revolved-crescent-lunge": {
+   "kind": "image",
+   "url": "/media/repdb/flat/revolved-crescent-lunge-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ring-dead-hang": {
+   "kind": "image",
+   "url": "/media/repdb/flat/ring-dead-hang-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ring-dips": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/ring-dips-start.webp",
+   "peak": "/media/repdb/flat/ring-dips-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ring-face-pull": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/ring-face-pull-start.webp",
+   "peak": "/media/repdb/flat/ring-face-pull-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ring-l-sit": {
+   "kind": "image",
+   "url": "/media/repdb/flat/ring-l-sit-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ring-muscle-up": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/ring-muscle-up-start.webp",
+   "peak": "/media/repdb/flat/ring-muscle-up-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ring-plank": {
+   "kind": "image",
+   "url": "/media/repdb/flat/ring-plank-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ring-push-up": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/ring-push-up-start.webp",
+   "peak": "/media/repdb/flat/ring-push-up-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ring-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/ring-row-start.webp",
+   "peak": "/media/repdb/flat/ring-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ring-support-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/ring-support-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:rings-inverted-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/rings-inverted-row-start.webp",
+   "peak": "/media/repdb/flat/rings-inverted-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:romanian-deadlift": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/romanian-deadlift-start.webp",
+   "peak": "/media/repdb/flat/romanian-deadlift-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:rope-climb": {
+   "kind": "image",
+   "url": "/media/repdb/flat/rope-climb-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:rowing-machine": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/rowing-machine-start.webp",
+   "peak": "/media/repdb/flat/rowing-machine-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:running": {
+   "kind": "image",
+   "url": "/media/repdb/flat/running-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:russian-twist": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/russian-twist-start.webp",
+   "peak": "/media/repdb/flat/russian-twist-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:sandbag-carry": {
+   "kind": "image",
+   "url": "/media/repdb/flat/sandbag-carry-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:savasana": {
+   "kind": "image",
+   "url": "/media/repdb/flat/savasana-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:scapular-pull-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/scapular-pull-ups-start.webp",
+   "peak": "/media/repdb/flat/scapular-pull-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:scissor-kicks": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/scissor-kicks-start.webp",
+   "peak": "/media/repdb/flat/scissor-kicks-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:seated-barbell-overhead-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/seated-barbell-overhead-press-start.webp",
+   "peak": "/media/repdb/flat/seated-barbell-overhead-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:seated-cable-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/seated-cable-row-start.webp",
+   "peak": "/media/repdb/flat/seated-cable-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:seated-calf-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/seated-calf-raise-start.webp",
+   "peak": "/media/repdb/flat/seated-calf-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:seated-db-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/seated-db-press-start.webp",
+   "peak": "/media/repdb/flat/seated-db-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:seated-dip-machine": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/seated-dip-machine-start.webp",
+   "peak": "/media/repdb/flat/seated-dip-machine-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:seated-dumbbell-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/seated-dumbbell-curl-start.webp",
+   "peak": "/media/repdb/flat/seated-dumbbell-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:seated-dumbbell-lateral-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/seated-dumbbell-lateral-raise-start.webp",
+   "peak": "/media/repdb/flat/seated-dumbbell-lateral-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:seated-dumbbell-tricep-extension": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/seated-dumbbell-tricep-extension-start.webp",
+   "peak": "/media/repdb/flat/seated-dumbbell-tricep-extension-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:seated-forward-fold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/seated-forward-fold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:seated-leg-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/seated-leg-curl-start.webp",
+   "peak": "/media/repdb/flat/seated-leg-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:seated-smith-machine-shoulder-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/seated-smith-machine-shoulder-press-start.webp",
+   "peak": "/media/repdb/flat/seated-smith-machine-shoulder-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:seated-spinal-twist": {
+   "kind": "image",
+   "url": "/media/repdb/flat/seated-spinal-twist-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:seated-straddle-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/seated-straddle-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:shrimp-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/shrimp-squat-start.webp",
+   "peak": "/media/repdb/flat/shrimp-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:shrug": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/shrug-start.webp",
+   "peak": "/media/repdb/flat/shrug-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:side-lunge": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/side-lunge-start.webp",
+   "peak": "/media/repdb/flat/side-lunge-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:side-lying-hip-abduction": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/side-lying-hip-abduction-start.webp",
+   "peak": "/media/repdb/flat/side-lying-hip-abduction-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:side-lying-hip-abduction-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/side-lying-hip-abduction-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:side-lying-hip-adduction": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/side-lying-hip-adduction-start.webp",
+   "peak": "/media/repdb/flat/side-lying-hip-adduction-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:side-lying-hip-adduction-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/side-lying-hip-adduction-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:side-lying-lateral-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/side-lying-lateral-raise-start.webp",
+   "peak": "/media/repdb/flat/side-lying-lateral-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:side-plank": {
+   "kind": "image",
+   "url": "/media/repdb/flat/side-plank-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:side-plank-leg-lift": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/side-plank-leg-lift-start.webp",
+   "peak": "/media/repdb/flat/side-plank-leg-lift-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:side-plank-leg-lift-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/side-plank-leg-lift-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:single-arm-chest-supported-dumbbell-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/single-arm-chest-supported-dumbbell-row-start.webp",
+   "peak": "/media/repdb/flat/single-arm-chest-supported-dumbbell-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:single-arm-db-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/single-arm-db-row-start.webp",
+   "peak": "/media/repdb/flat/single-arm-db-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:single-arm-dumbbell-bench-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/single-arm-dumbbell-bench-press-start.webp",
+   "peak": "/media/repdb/flat/single-arm-dumbbell-bench-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:single-arm-dumbbell-overhead-tricep-extension": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/single-arm-dumbbell-overhead-tricep-extension-start.webp",
+   "peak": "/media/repdb/flat/single-arm-dumbbell-overhead-tricep-extension-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:single-arm-hammer-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/single-arm-hammer-curl-start.webp",
+   "peak": "/media/repdb/flat/single-arm-hammer-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:single-arm-machine-shoulder-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/single-arm-machine-shoulder-press-start.webp",
+   "peak": "/media/repdb/flat/single-arm-machine-shoulder-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:single-arm-plank": {
+   "kind": "image",
+   "url": "/media/repdb/flat/single-arm-plank-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:single-arm-plate-loaded-lateral-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/single-arm-plate-loaded-lateral-raise-start.webp",
+   "peak": "/media/repdb/flat/single-arm-plate-loaded-lateral-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:single-arm-tricep-pushdown": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/single-arm-tricep-pushdown-start.webp",
+   "peak": "/media/repdb/flat/single-arm-tricep-pushdown-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:single-db-svend-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/single-db-svend-press-start.webp",
+   "peak": "/media/repdb/flat/single-db-svend-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:single-leg-box-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/single-leg-box-squat-start.webp",
+   "peak": "/media/repdb/flat/single-leg-box-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:single-leg-calf-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/single-leg-calf-raise-start.webp",
+   "peak": "/media/repdb/flat/single-leg-calf-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:single-leg-extension": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/single-leg-extension-start.webp",
+   "peak": "/media/repdb/flat/single-leg-extension-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:single-leg-glute-bridge": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/single-leg-glute-bridge-start.webp",
+   "peak": "/media/repdb/flat/single-leg-glute-bridge-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:single-leg-glute-bridge-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/single-leg-glute-bridge-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:single-leg-hip-thrust": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/single-leg-hip-thrust-start.webp",
+   "peak": "/media/repdb/flat/single-leg-hip-thrust-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:single-leg-hip-thrust-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/single-leg-hip-thrust-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:single-leg-lying-leg-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/single-leg-lying-leg-curl-start.webp",
+   "peak": "/media/repdb/flat/single-leg-lying-leg-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:single-leg-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/single-leg-press-start.webp",
+   "peak": "/media/repdb/flat/single-leg-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:single-leg-rdl-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/single-leg-rdl-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:single-leg-romanian-deadlift": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/single-leg-romanian-deadlift-start.webp",
+   "peak": "/media/repdb/flat/single-leg-romanian-deadlift-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:sissy-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/sissy-squat-start.webp",
+   "peak": "/media/repdb/flat/sissy-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:sit-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/sit-ups-start.webp",
+   "peak": "/media/repdb/flat/sit-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:six-inch-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/six-inch-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:ski-erg": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/ski-erg-start.webp",
+   "peak": "/media/repdb/flat/ski-erg-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:skull-crusher": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/skull-crusher-start.webp",
+   "peak": "/media/repdb/flat/skull-crusher-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:sled-push": {
+   "kind": "image",
+   "url": "/media/repdb/flat/sled-push-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:sled-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/sled-row-start.webp",
+   "peak": "/media/repdb/flat/sled-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:smith-machine-bench-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/smith-machine-bench-press-start.webp",
+   "peak": "/media/repdb/flat/smith-machine-bench-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:smith-machine-bent-over-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/smith-machine-bent-over-row-start.webp",
+   "peak": "/media/repdb/flat/smith-machine-bent-over-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:smith-machine-bulgarian-split": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/smith-machine-bulgarian-split-start.webp",
+   "peak": "/media/repdb/flat/smith-machine-bulgarian-split-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:smith-machine-calf-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/smith-machine-calf-raise-start.webp",
+   "peak": "/media/repdb/flat/smith-machine-calf-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:smith-machine-decline-bench-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/smith-machine-decline-bench-press-start.webp",
+   "peak": "/media/repdb/flat/smith-machine-decline-bench-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:smith-machine-front-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/smith-machine-front-squat-start.webp",
+   "peak": "/media/repdb/flat/smith-machine-front-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:smith-machine-good-morning": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/smith-machine-good-morning-start.webp",
+   "peak": "/media/repdb/flat/smith-machine-good-morning-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:smith-machine-hip-thrust": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/smith-machine-hip-thrust-start.webp",
+   "peak": "/media/repdb/flat/smith-machine-hip-thrust-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:smith-machine-incline-bench-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/smith-machine-incline-bench-press-start.webp",
+   "peak": "/media/repdb/flat/smith-machine-incline-bench-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:smith-machine-rdl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/smith-machine-rdl-start.webp",
+   "peak": "/media/repdb/flat/smith-machine-rdl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:smith-machine-reverse-grip-bent-over-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/smith-machine-reverse-grip-bent-over-row-start.webp",
+   "peak": "/media/repdb/flat/smith-machine-reverse-grip-bent-over-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:smith-machine-reverse-lunge": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/smith-machine-reverse-lunge-start.webp",
+   "peak": "/media/repdb/flat/smith-machine-reverse-lunge-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:smith-machine-shoulder-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/smith-machine-shoulder-press-start.webp",
+   "peak": "/media/repdb/flat/smith-machine-shoulder-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:smith-machine-shrug": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/smith-machine-shrug-start.webp",
+   "peak": "/media/repdb/flat/smith-machine-shrug-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:smith-machine-split-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/smith-machine-split-squat-start.webp",
+   "peak": "/media/repdb/flat/smith-machine-split-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:smith-machine-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/smith-machine-squat-start.webp",
+   "peak": "/media/repdb/flat/smith-machine-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:smith-machine-upright-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/smith-machine-upright-row-start.webp",
+   "peak": "/media/repdb/flat/smith-machine-upright-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:snatch": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/snatch-start.webp",
+   "peak": "/media/repdb/flat/snatch-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:sphinx-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/sphinx-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:spider-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/spider-curl-start.webp",
+   "peak": "/media/repdb/flat/spider-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:spiderman-push-up": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/spiderman-push-up-start.webp",
+   "peak": "/media/repdb/flat/spiderman-push-up-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:split-jerk": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/split-jerk-start.webp",
+   "peak": "/media/repdb/flat/split-jerk-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:split-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/split-squat-start.webp",
+   "peak": "/media/repdb/flat/split-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:spoto-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/spoto-press-start.webp",
+   "peak": "/media/repdb/flat/spoto-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/squat-start.webp",
+   "peak": "/media/repdb/flat/squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:squat-hold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/squat-hold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:squat-pulse": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/squat-pulse-start.webp",
+   "peak": "/media/repdb/flat/squat-pulse-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:stability-ball-hip-bridge": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/stability-ball-hip-bridge-start.webp",
+   "peak": "/media/repdb/flat/stability-ball-hip-bridge-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:stability-ball-knee-tuck": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/stability-ball-knee-tuck-start.webp",
+   "peak": "/media/repdb/flat/stability-ball-knee-tuck-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:stability-ball-push-up": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/stability-ball-push-up-start.webp",
+   "peak": "/media/repdb/flat/stability-ball-push-up-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:stability-ball-push-up-hands-on-ball": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/stability-ball-push-up-hands-on-ball-start.webp",
+   "peak": "/media/repdb/flat/stability-ball-push-up-hands-on-ball-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:stability-ball-wall-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/stability-ball-wall-squat-start.webp",
+   "peak": "/media/repdb/flat/stability-ball-wall-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:stair-climber": {
+   "kind": "image",
+   "url": "/media/repdb/flat/stair-climber-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:standing-adductor-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/standing-adductor-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:standing-calf-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/standing-calf-raise-start.webp",
+   "peak": "/media/repdb/flat/standing-calf-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:standing-calf-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/standing-calf-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:standing-forward-fold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/standing-forward-fold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:standing-forward-fold-to-half-lift": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/standing-forward-fold-to-half-lift-start.webp",
+   "peak": "/media/repdb/flat/standing-forward-fold-to-half-lift-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:standing-hip-abduction": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/standing-hip-abduction-start.webp",
+   "peak": "/media/repdb/flat/standing-hip-abduction-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:standing-quad-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/standing-quad-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:standing-side-bend": {
+   "kind": "image",
+   "url": "/media/repdb/flat/standing-side-bend-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:standing-side-bend-flow": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/standing-side-bend-flow-start.webp",
+   "peak": "/media/repdb/flat/standing-side-bend-flow-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:standing-split": {
+   "kind": "image",
+   "url": "/media/repdb/flat/standing-split-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:stationary-bike": {
+   "kind": "image",
+   "url": "/media/repdb/flat/stationary-bike-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:step-up-to-balance": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/step-up-to-balance-start.webp",
+   "peak": "/media/repdb/flat/step-up-to-balance-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:step-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/step-ups-start.webp",
+   "peak": "/media/repdb/flat/step-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:stiff-leg-deadlift": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/stiff-leg-deadlift-start.webp",
+   "peak": "/media/repdb/flat/stiff-leg-deadlift-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:straight-arm-pulldown": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/straight-arm-pulldown-start.webp",
+   "peak": "/media/repdb/flat/straight-arm-pulldown-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:straight-bar-cable-front-raise": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/straight-bar-cable-front-raise-start.webp",
+   "peak": "/media/repdb/flat/straight-bar-cable-front-raise-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:straight-bar-dips": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/straight-bar-dips-start.webp",
+   "peak": "/media/repdb/flat/straight-bar-dips-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:strict-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/strict-curl-start.webp",
+   "peak": "/media/repdb/flat/strict-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:suitcase-carry": {
+   "kind": "image",
+   "url": "/media/repdb/flat/suitcase-carry-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:sumo-deadlift": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/sumo-deadlift-start.webp",
+   "peak": "/media/repdb/flat/sumo-deadlift-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:sumo-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/sumo-squat-start.webp",
+   "peak": "/media/repdb/flat/sumo-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:superman": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/superman-start.webp",
+   "peak": "/media/repdb/flat/superman-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:supine-spinal-twist": {
+   "kind": "image",
+   "url": "/media/repdb/flat/supine-spinal-twist-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:supine-windshield-wipers": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/supine-windshield-wipers-start.webp",
+   "peak": "/media/repdb/flat/supine-windshield-wipers-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:supported-shoulderstand": {
+   "kind": "image",
+   "url": "/media/repdb/flat/supported-shoulderstand-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:supported-single-leg-stand": {
+   "kind": "image",
+   "url": "/media/repdb/flat/supported-single-leg-stand-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:svend-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/svend-press-start.webp",
+   "peak": "/media/repdb/flat/svend-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:t-bar-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/t-bar-row-start.webp",
+   "peak": "/media/repdb/flat/t-bar-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:tandem-stance": {
+   "kind": "image",
+   "url": "/media/repdb/flat/tandem-stance-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:thoracic-bridge": {
+   "kind": "image",
+   "url": "/media/repdb/flat/thoracic-bridge-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:thread-the-needle": {
+   "kind": "image",
+   "url": "/media/repdb/flat/thread-the-needle-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:thread-the-needle-flow": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/thread-the-needle-flow-start.webp",
+   "peak": "/media/repdb/flat/thread-the-needle-flow-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:three-legged-dog": {
+   "kind": "image",
+   "url": "/media/repdb/flat/three-legged-dog-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:thruster": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/thruster-start.webp",
+   "peak": "/media/repdb/flat/thruster-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:toes-to-bar": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/toes-to-bar-start.webp",
+   "peak": "/media/repdb/flat/toes-to-bar-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:torso-twists": {
+   "kind": "image",
+   "url": "/media/repdb/flat/torso-twists-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:treadmill-running": {
+   "kind": "image",
+   "url": "/media/repdb/flat/treadmill-running-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:tree-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/tree-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:triangle-pose": {
+   "kind": "image",
+   "url": "/media/repdb/flat/triangle-pose-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:tricep-kickback": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/tricep-kickback-start.webp",
+   "peak": "/media/repdb/flat/tricep-kickback-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:tricep-pushdown": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/tricep-pushdown-start.webp",
+   "peak": "/media/repdb/flat/tricep-pushdown-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:triceps-dip-hold-bars": {
+   "kind": "image",
+   "url": "/media/repdb/flat/triceps-dip-hold-bars-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:triceps-dip-hold-bench": {
+   "kind": "image",
+   "url": "/media/repdb/flat/triceps-dip-hold-bench-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:trx-bicep-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/trx-bicep-curl-start.webp",
+   "peak": "/media/repdb/flat/trx-bicep-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:trx-chest-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/trx-chest-press-start.webp",
+   "peak": "/media/repdb/flat/trx-chest-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:trx-face-pull": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/trx-face-pull-start.webp",
+   "peak": "/media/repdb/flat/trx-face-pull-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:trx-hamstring-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/trx-hamstring-curl-start.webp",
+   "peak": "/media/repdb/flat/trx-hamstring-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:trx-lunge": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/trx-lunge-start.webp",
+   "peak": "/media/repdb/flat/trx-lunge-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:trx-pistol-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/trx-pistol-squat-start.webp",
+   "peak": "/media/repdb/flat/trx-pistol-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:trx-plank": {
+   "kind": "image",
+   "url": "/media/repdb/flat/trx-plank-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:trx-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/trx-row-start.webp",
+   "peak": "/media/repdb/flat/trx-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:trx-side-plank": {
+   "kind": "image",
+   "url": "/media/repdb/flat/trx-side-plank-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:trx-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/trx-squat-start.webp",
+   "peak": "/media/repdb/flat/trx-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:trx-tricep-extension": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/trx-tricep-extension-start.webp",
+   "peak": "/media/repdb/flat/trx-tricep-extension-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:trx-y-fly": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/trx-y-fly-start.webp",
+   "peak": "/media/repdb/flat/trx-y-fly-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:upright-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/upright-row-start.webp",
+   "peak": "/media/repdb/flat/upright-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:upward-dog": {
+   "kind": "image",
+   "url": "/media/repdb/flat/upward-dog-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:v-bar-lat-pulldown": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/v-bar-lat-pulldown-start.webp",
+   "peak": "/media/repdb/flat/v-bar-lat-pulldown-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:v-bar-tricep-pushdown": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/v-bar-tricep-pushdown-start.webp",
+   "peak": "/media/repdb/flat/v-bar-tricep-pushdown-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:v-sit": {
+   "kind": "image",
+   "url": "/media/repdb/flat/v-sit-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:v-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/v-ups-start.webp",
+   "peak": "/media/repdb/flat/v-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:walking": {
+   "kind": "image",
+   "url": "/media/repdb/flat/walking-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:walking-lunge": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/walking-lunge-start.webp",
+   "peak": "/media/repdb/flat/walking-lunge-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:wall-ball": {
+   "kind": "image",
+   "url": "/media/repdb/flat/wall-ball-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:wall-hamstring-stretch": {
+   "kind": "image",
+   "url": "/media/repdb/flat/wall-hamstring-stretch-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:wall-push-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/wall-push-ups-start.webp",
+   "peak": "/media/repdb/flat/wall-push-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:wall-sit": {
+   "kind": "image",
+   "url": "/media/repdb/flat/wall-sit-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:warrior-one": {
+   "kind": "image",
+   "url": "/media/repdb/flat/warrior-one-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:warrior-three": {
+   "kind": "image",
+   "url": "/media/repdb/flat/warrior-three-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:warrior-two": {
+   "kind": "image",
+   "url": "/media/repdb/flat/warrior-two-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:weighted-dips": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/weighted-dips-start.webp",
+   "peak": "/media/repdb/flat/weighted-dips-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:weighted-pull-up": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/weighted-pull-up-start.webp",
+   "peak": "/media/repdb/flat/weighted-pull-up-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:weighted-wall-crunch": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/weighted-wall-crunch-start.webp",
+   "peak": "/media/repdb/flat/weighted-wall-crunch-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:wide-grip-bench-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/wide-grip-bench-press-start.webp",
+   "peak": "/media/repdb/flat/wide-grip-bench-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:wide-grip-pull-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/wide-grip-pull-ups-start.webp",
+   "peak": "/media/repdb/flat/wide-grip-pull-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:wide-grip-push-ups": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/wide-grip-push-ups-start.webp",
+   "peak": "/media/repdb/flat/wide-grip-push-ups-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:wide-grip-seated-cable-row": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/wide-grip-seated-cable-row-start.webp",
+   "peak": "/media/repdb/flat/wide-grip-seated-cable-row-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:wide-legged-forward-fold": {
+   "kind": "image",
+   "url": "/media/repdb/flat/wide-legged-forward-fold-main.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:wide-stance-leg-press": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/wide-stance-leg-press-start.webp",
+   "peak": "/media/repdb/flat/wide-stance-leg-press-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:worlds-greatest-stretch": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/worlds-greatest-stretch-start.webp",
+   "peak": "/media/repdb/flat/worlds-greatest-stretch-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:wrist-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/wrist-curl-start.webp",
+   "peak": "/media/repdb/flat/wrist-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:wrist-roller": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/wrist-roller-start.webp",
+   "peak": "/media/repdb/flat/wrist-roller-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:zercher-squat": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/zercher-squat-start.webp",
+   "peak": "/media/repdb/flat/zercher-squat-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  },
+  "repdb:zottman-curl": {
+   "kind": "poses",
+   "url": "/media/repdb/flat/zottman-curl-start.webp",
+   "peak": "/media/repdb/flat/zottman-curl-peak.webp",
+   "licence": "RepDB free tier · Exercise data by RepDB (repdb.co)"
+  }
+ }
+}
