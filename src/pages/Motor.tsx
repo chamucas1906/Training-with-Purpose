@@ -88,7 +88,7 @@ function Engine() {
         ].map((p, i) => (
           <li key={p.t} className={`px-4 py-3.5 ${i < 4 ? 'border-r hair' : ''} relative`}>
             {i < 4 && <span className="absolute -right-[7px] top-1/2 -translate-y-1/2 font-mono text-[12px] text-goldink bg-navy">→</span>}
-            <div className="flex items-baseline gap-2"><span className="font-mono text-[11.5px] text-goldink">{String(i + 1).padStart(2, '0')}</span><span className="label">{p.t}</span></div>
+            <div className="flex items-baseline gap-2"><span className="font-mono text-[12px] text-goldink">{String(i + 1).padStart(2, '0')}</span><span className="label">{p.t}</span></div>
             <div className="font-display uppercase text-[20px] mt-1.5 leading-none">{p.v}</div>
             <div className="text-[12.5px] text-slate mt-1">{p.d}</div>
           </li>
@@ -104,7 +104,7 @@ function Engine() {
             <select aria-label="Cliente" className="field" value={c.id} onChange={(e) => { const d = openDraft(s, e.target.value); if (d) s.nav({ page: 'motor', id: d.id }); else { setPreviewClient(e.target.value); if (s.route.id) s.nav({ page: 'motor' }) } }}>
               {s.clients.map((x) => <option key={x.id} value={x.id}>{x.nome}{openDraft(s, x.id) ? ' · rascunho' : ''}</option>)}
             </select>
-            <div className="mt-2 font-mono text-[11.5px] text-slate">{a ? `${a.id} · ${a.status === 'rascunho' ? 'rascunho' : a.status}` : 'Pré-visualização com o perfil atual'}</div>
+            <div className="mt-2 font-mono text-[12px] text-slate">{a ? `${a.id} · ${a.status === 'rascunho' ? 'rascunho' : a.status}` : 'Pré-visualização com o perfil atual'}</div>
           </div>
           <div className="border hair p-4 space-y-4">
             <div className="flex items-end justify-between">
@@ -155,7 +155,7 @@ function Engine() {
         <section className="min-w-0">
           <div className="flex items-center gap-1.5 mb-4 flex-wrap">
             {(['TODOS', ...groups] as const).map((g) => (
-              <button key={g} onClick={() => setFilter(g)} className={`chip !px-2 !text-[11px] !tracking-[0.08em] ${filter === g ? 'chip-on' : ''}`}>
+              <button key={g} onClick={() => setFilter(g)} className={`chip !px-2 !text-[12px] !tracking-[0.08em] ${filter === g ? 'chip-on' : ''}`}>
                 {g === 'TODOS' ? 'Todos' : STATUS_LABEL[g]} <span className="text-slate">{g === 'TODOS' ? out.recs.length : out.recs.filter((r) => r.status === g).length}</span>
               </button>
             ))}
@@ -174,7 +174,7 @@ function Engine() {
                   <StatusTag s={g} />
                   <span className="text-[13px] text-slate">{{ RECOMENDADO: 'Adequados ao perfil e ao objetivo', CONDICIONAL: 'Adequados após confirmar critérios', NAO_PRIORITARIO: 'Acrescentam pouco valor a esta avaliação', BLOQUEADO: 'Contraindicação, segurança ou equipamento' }[g]}</span>
                   <span className="flex-1 h-px bg-slate/30" />
-                  {compact && <button className="font-mono text-[11.5px] text-slate hover:text-goldink" onClick={() => setShowLow(!showLow)}>{showLow ? 'Recolher' : `Mostrar ${list.length}`}</button>}
+                  {compact && <button className="font-mono text-[12px] text-slate hover:text-goldink" onClick={() => setShowLow(!showLow)}>{showLow ? 'Recolher' : `Mostrar ${list.length}`}</button>}
                 </div>
                 {compact && !showLow ? null : compact ? (
                   <div className="border hair">
@@ -210,12 +210,12 @@ function Engine() {
               const r = recMap[id]
               return (
                 <li key={id} className="flex items-center gap-2 px-4 py-2 border-b hair text-[13px] group">
-                  <span className="font-mono text-[11px] text-slate w-5">{String(i + 1).padStart(2, '0')}</span>
+                  <span className="font-mono text-[12px] text-slate w-5">{String(i + 1).padStart(2, '0')}</span>
                   <button className="flex-1 text-left truncate hover:text-goldink" onClick={() => setSheet(r.test)}>{r.test.nome}</button>
                   {r.status === 'CONDICIONAL' && <span className="font-mono text-goldink text-[12px]" title="Condicional">?</span>}
                   {r.status === 'BLOQUEADO' && <span className="font-mono text-off text-[12px]" title="Bloqueado">×</span>}
-                  <span className="font-mono text-[11px] text-slate">{r.test.duracao}′</span>
-                  <button className="font-mono text-[11.5px] text-slate hover:text-goldink px-1" title="Substituir" onClick={() => setSwap(id)}>⇄</button>
+                  <span className="font-mono text-[12px] text-slate">{r.test.duracao}′</span>
+                  <button className="font-mono text-[12px] text-slate hover:text-goldink px-1" title="Substituir" onClick={() => setSwap(id)}>⇄</button>
                   <button className="font-mono text-[13px] text-slate hover:text-goldink px-1" title="Remover" onClick={() => remove(id)}>×</button>
                 </li>
               )
@@ -229,14 +229,14 @@ function Engine() {
           </div>
           <div className="p-4 border-b hair">
             <div className="label mb-2">Cobertura</div>
-            <div className="grid grid-cols-4 gap-1">{CATEGORY_ORDER.map((k) => { const n = sel.filter((id) => TEST_MAP[id].categoria === k).length; return <div key={k} title={CATEGORIES[k]} className={`border text-center py-1 ${n ? 'border-gold/70' : 'hair'}`}><div className={`font-display text-[14px] leading-none ${n ? 'text-goldink' : 'text-slate'}`}>{n}</div><div className="font-mono text-[8.5px] uppercase text-slate mt-0.5 tracking-[0.06em]">{CATEGORY_SHORT[k].slice(0, 5)}</div></div> })}</div>
+            <div className="grid grid-cols-4 gap-1">{CATEGORY_ORDER.map((k) => { const n = sel.filter((id) => TEST_MAP[id].categoria === k).length; return <div key={k} title={CATEGORIES[k]} className={`border text-center py-1 ${n ? 'border-gold/70' : 'hair'}`}><div className={`font-display text-[14px] leading-none ${n ? 'text-goldink' : 'text-slate'}`}>{n}</div><div className="font-mono text-[12px] uppercase text-slate mt-0.5 tracking-[0.06em]">{CATEGORY_SHORT[k].slice(0, 5)}</div></div> })}</div>
           </div>
           <div className="p-4 border-b hair">
             <div className="label mb-2">Verificação de incompatibilidades</div>
             <ul className="space-y-1.5 text-[13px]">{issues.map((x, i) => <li key={i} className="flex gap-2"><span className={`font-mono ${x.tipo === 'erro' ? 'text-off' : x.tipo === 'aviso' ? 'text-goldink' : 'text-slate'}`}>{x.tipo === 'erro' ? '×' : x.tipo === 'aviso' ? '?' : '→'}</span><span className={x.tipo === 'info' ? 'text-slate' : ''}>{x.texto}</span></li>)}</ul>
           </div>
           <div className="p-4 space-y-2">
-            {touched && <button className="btn-ghost w-full justify-center !text-[11px]" onClick={() => { setSel(out.recomendados); setTouched(false); setRejected([]) }}>Repor proposta do motor</button>}
+            {touched && <button className="btn-ghost w-full justify-center !text-[12px]" onClick={() => { setSel(out.recomendados); setTouched(false); setRejected([]) }}>Repor proposta do motor</button>}
             <button className="btn-gold w-full justify-center" disabled={!sel.length || hasErr} onClick={confirm}>Confirmar bateria final →</button>
             {hasErr && <div className="text-[12px] text-slate text-center">Remove os testes bloqueados para confirmar.</div>}
             {!a && <div className="text-[12px] text-slate text-center">Será criado um rascunho de avaliação para {c.nome.split(' ')[0]}.</div>}
@@ -276,13 +276,13 @@ function RecCard({ r, recMap, inB, rejected, onAdd, onReject, onRemove, onSheet,
       <div className="p-4 flex gap-4">
         <div className="w-[52px] shrink-0 text-center">
           <div className="font-display text-[28px] leading-none text-goldink">{r.score}</div>
-          <div className="font-mono text-[8.5px] uppercase tracking-[0.1em] text-slate mt-1">relevância</div>
+          <div className="font-mono text-[12px] uppercase tracking-[0.1em] text-slate mt-1">relevância</div>
           <Bar value={r.score} className="mt-2" />
         </div>
         <div className="flex-1 min-w-0">
           <div className="flex items-start justify-between gap-3">
             <div>
-              <button onClick={onSheet} className="font-display uppercase text-[17px] tracking-[0.02em] text-left hover:text-goldink leading-tight">{t.nome}</button>
+              <button onClick={onSheet} className="font-display uppercase text-[17px] tracking-[0.02em] text-left hover:text-goldink leading-tight py-0.5 min-h-[24px]">{t.nome}</button>
               <div className="text-[12.5px] text-slate mt-0.5 font-mono uppercase tracking-[0.08em]">{CATEGORY_SHORT[t.categoria]} · {t.duracao} min · {t.capacidade}</div>
             </div>
             <StatusTag s={r.status} small />
@@ -298,8 +298,8 @@ function RecCard({ r, recMap, inB, rejected, onAdd, onReject, onRemove, onSheet,
                 {r.esclarecer.map((k) => (
                   <div key={k} className="flex items-center gap-3 text-[13px]">
                     <span className="flex-1">{HEALTH_Q[k].q}?</span>
-                    <button className="font-mono text-[11.5px] uppercase border hair-strong px-2 py-0.5 hover:border-gold hover:text-goldink" onClick={() => onAnswer(k, 'nao')}>Não</button>
-                    <button className="font-mono text-[11.5px] uppercase border hair-strong px-2 py-0.5 hover:border-gold hover:text-goldink" onClick={() => onAnswer(k, 'sim')}>Sim</button>
+                    <button className="font-mono text-[12px] uppercase border hair-strong px-2 py-0.5 hover:border-gold hover:text-goldink" onClick={() => onAnswer(k, 'nao')}>Não</button>
+                    <button className="font-mono text-[12px] uppercase border hair-strong px-2 py-0.5 hover:border-gold hover:text-goldink" onClick={() => onAnswer(k, 'sim')}>Sim</button>
                   </div>
                 ))}
               </div>
@@ -323,10 +323,10 @@ function RecCard({ r, recMap, inB, rejected, onAdd, onReject, onRemove, onSheet,
         </div>
       </div>
       <div className="flex border-t hair">
-        {inB ? <button className="flex-1 py-2 font-mono text-[11.5px] uppercase tracking-[0.12em] text-goldink hover:bg-gold/10" onClick={onRemove}>[×] Na bateria</button>
-          : <button className="flex-1 py-2 font-mono text-[11.5px] uppercase tracking-[0.12em] text-off hover:text-goldink" onClick={onAdd}>+ Aceitar</button>}
-        <button className="flex-1 py-2 font-mono text-[11.5px] uppercase tracking-[0.12em] text-slate hover:text-off border-l hair" onClick={onReject}>{rejected ? 'Rejeitado' : '× Rejeitar'}</button>
-        <button className="flex-1 py-2 font-mono text-[11.5px] uppercase tracking-[0.12em] text-slate hover:text-off border-l hair" onClick={onSheet}>[ ] Protocolo</button>
+        {inB ? <button className="flex-1 py-2 font-mono text-[12px] uppercase tracking-[0.12em] text-goldink hover:bg-gold/10" onClick={onRemove}>[×] Na bateria</button>
+          : <button className="flex-1 py-2 font-mono text-[12px] uppercase tracking-[0.12em] text-off hover:text-goldink" onClick={onAdd}>+ Aceitar</button>}
+        <button className="flex-1 py-2 font-mono text-[12px] uppercase tracking-[0.12em] text-slate hover:text-off border-l hair" onClick={onReject}>{rejected ? 'Rejeitado' : '× Rejeitar'}</button>
+        <button className="flex-1 py-2 font-mono text-[12px] uppercase tracking-[0.12em] text-slate hover:text-off border-l hair" onClick={onSheet}>[ ] Protocolo</button>
       </div>
     </article>
   )
@@ -338,8 +338,8 @@ function CompactRow({ r, inB, onAdd, onRemove, onSheet }: { r: Rec; inB: boolean
       <span className="font-mono text-[12px] text-slate w-6 text-right">{r.score}</span>
       <button onClick={onSheet} className="w-[220px] text-left text-[13px] hover:text-goldink truncate">{r.test.nome}</button>
       <span className="flex-1 text-[13px] text-slate truncate" title={r.motivo}>{r.motivo}</span>
-      {r.status !== 'BLOQUEADO' && (inB ? <button className="font-mono text-[11.5px] text-goldink" onClick={onRemove}>[×]</button> : <button className="font-mono text-[11.5px] text-slate hover:text-goldink" onClick={onAdd}>+ Adicionar</button>)}
-      {r.status === 'BLOQUEADO' && <span className="font-mono text-[11px] text-slate uppercase">{r.bloqueioTipo === 'equipamento' ? 'Equipamento' : 'Segurança'}</span>}
+      {r.status !== 'BLOQUEADO' && (inB ? <button className="font-mono text-[12px] text-goldink" onClick={onRemove}>[×]</button> : <button className="font-mono text-[12px] text-slate hover:text-goldink" onClick={onAdd}>+ Adicionar</button>)}
+      {r.status === 'BLOQUEADO' && <span className="font-mono text-[12px] text-slate uppercase">{r.bloqueioTipo === 'equipamento' ? 'Equipamento' : 'Segurança'}</span>}
     </div>
   )
 }
@@ -360,7 +360,7 @@ function AddModal({ recMap, sel, onAdd, onClose, onSheet }: { recMap: Record<str
               {ts.map((t) => { const r = recMap[t.id]; const inB = sel.includes(t.id); return (
                 <li key={t.id} className="flex items-center gap-3 px-3 py-2 border-b hair last:border-0 text-[13px]">
                   <button className="flex-1 text-left hover:text-goldink" onClick={() => onSheet(t)}>{t.nome}</button>
-                  <span className="font-mono text-[11.5px] text-slate">{t.duracao}′</span>
+                  <span className="font-mono text-[12px] text-slate">{t.duracao}′</span>
                   <StatusTag s={r.status} small />
                   <button className="btn-line !px-2.5 !py-0.5" disabled={inB || r.status === 'BLOQUEADO'} onClick={() => onAdd(t.id)}>{inB ? '[×]' : '+'}</button>
                 </li>
@@ -390,7 +390,7 @@ function Catalogo() {
         if (!ts.length) return null
         return (
           <section key={k} className="mb-8">
-            <div className="flex items-baseline gap-3 mb-3"><span className="font-mono text-[11.5px] text-goldink">{String(ci + 1).padStart(2, '0')}</span><h3 className="font-display uppercase text-[16px] tracking-[0.04em]">{CATEGORIES[k]}</h3><span className="flex-1 h-px bg-gold/40 ml-2" /></div>
+            <div className="flex items-baseline gap-3 mb-3"><span className="font-mono text-[12px] text-goldink">{String(ci + 1).padStart(2, '0')}</span><h3 className="font-display uppercase text-[16px] tracking-[0.04em]">{CATEGORIES[k]}</h3><span className="flex-1 h-px bg-gold/40 ml-2" /></div>
             <div className="grid grid-cols-3 gap-3">
               {ts.map((t) => {
                 const avail = t.equipamento.every((e) => s.settings.equipamento[e])
@@ -398,12 +398,12 @@ function Catalogo() {
                   <button key={t.id} onClick={() => setSheet(t)} className={`border hair p-4 text-left hover:border-gold group ${avail ? '' : 'opacity-50'}`}>
                     <div className="flex justify-between items-start gap-2">
                       <div className="font-display uppercase text-[15px] leading-tight group-hover:text-goldink">{t.nome}</div>
-                      <span className="font-mono text-[11.5px] text-slate shrink-0">{t.duracao}′</span>
+                      <span className="font-mono text-[12px] text-slate shrink-0">{t.duracao}′</span>
                     </div>
                     <div className="text-[13px] text-slate mt-2 leading-snug">{t.objetivo}</div>
                     <div className="flex items-center justify-between mt-3 pt-2 border-t hair">
-                      <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-slate">{t.variaveis.length} variáveis · {t.alternativas.length} alternativas</span>
-                      <span className={`font-mono text-[11px] uppercase ${avail ? 'text-goldink' : 'text-off'}`}>{avail ? '→ Disponível' : '× Equipamento'}</span>
+                      <span className="font-mono text-[12px] uppercase tracking-[0.1em] text-slate">{t.variaveis.length} variáveis · {t.alternativas.length} alternativas</span>
+                      <span className={`font-mono text-[12px] uppercase ${avail ? 'text-goldink' : 'text-off'}`}>{avail ? '→ Disponível' : '× Equipamento'}</span>
                     </div>
                   </button>
                 )

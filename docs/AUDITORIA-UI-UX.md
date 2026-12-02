@@ -83,7 +83,14 @@ A fórmula é dura e conta cada **causa raiz** uma vez. A nota baixa vem de pouc
 - **Blocker 2 resolvido:** nome do cliente em `<button>` nas tabelas de Clientes e Avaliações (o Enter borbulha para o `onClick` da linha) e nos cartões do kanban. Testado: Enter na primeira linha abriu o perfil do cliente.
 - **Crítico 5 resolvido:** setas do kanban com `aria-label` e visíveis em `group-focus-within`.
 - `tsc --noEmit` sem erros.
-- **Por fazer:** críticos 3, 4, 6, 7 e todos os avisos e dicas. Os rótulos de `Execucao` (`L` dentro de `map`) e do fluxo de avaliação não foram abertos um a um no browser.
+- **Segunda ronda (2026-11-30), verificada no browser:**
+  - **Crítico 3:** `Modal`/`Drawer` com `role="dialog"`, `aria-modal`, `aria-labelledby`, foco para dentro ao abrir, Tab preso e foco devolvido ao gatilho (testado com Escape).
+  - **Crítico 4:** `:focus-visible` global em `goldink` (medido `rgb(138,106,31)`, 5:1) e `.field:focus-visible`.
+  - **Crítico 6:** `min-width: 1280px` removido; sidebar colapsável abaixo de 1024px com cabeçalho e botão de menu; a 820px sem scroll horizontal da página.
+  - **Crítico 7:** texto < 12px passou a 0 em todos os ecrãs (incluindo o 8,5px do Motor e os eixos dos gráficos).
+  - **Avisos:** `aria-live` nos toasts, `aria-current` + `aria-label` na navegação, `aria-pressed` em `Seg`/`TriToggle`, `accessibilityLayer` nos 3 gráficos, `prefers-reduced-motion` para `fade-in`/`grow`/transições, 1 `h1` por ecrã, alvos ≥ 24px em Avaliações e Motor.
+  - **Dicas:** `.btn:active` com `scale(0.96)`, `transition-all` removido, `tabular-nums`, `text-wrap: balance/pretty`, destaque da linha em `:focus-within`.
+- **Por fazer:** 34 alvos pequenos nos controlos de ordenação do Motor e 2 em Exercícios; `title` como única dica (58); `aria-pressed` nos `chip` das páginas; abaixo de ~820px as grelhas de várias colunas (ex. Motor) ainda não reorganizam; rótulos de `Execucao` e do fluxo de avaliação não abertos um a um.
 
 ## Não verificado
 

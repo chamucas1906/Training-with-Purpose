@@ -95,7 +95,7 @@ export default function ClientePerfil() {
             {evo.length > 1 ? (
               <div className="h-[190px] -ml-3">
                 <ResponsiveContainer>
-                  <LineChart data={evo}>
+                  <LineChart accessibilityLayer data={evo}>
                     <CartesianGrid vertical={false} stroke="rgba(90,107,125,0.2)" />
                     <XAxis dataKey="d" {...chartAxis} axisLine={false} />
                     <YAxis yAxisId="a" {...chartAxis} axisLine={false} width={34} domain={['dataMin - 3', 'dataMax + 3']} />
@@ -142,7 +142,7 @@ export default function ClientePerfil() {
                         <span className="truncate pr-2">{t.nome}</span>
                         <span className="flex items-center gap-3 shrink-0">
                           <span className="font-mono text-[13px]">{fmtMetric(cl.value, t.primary!.unit)} <span className="text-slate">{t.primary!.unit}</span></span>
-                          {cl.band && <span className={`font-mono text-[11px] w-[64px] text-right ${cl.band === 'acima' ? 'text-goldink' : cl.band === 'abaixo' ? 'text-off' : 'text-slate'}`}>{bandTxt[cl.band]}</span>}
+                          {cl.band && <span className={`font-mono text-[12px] w-[64px] text-right ${cl.band === 'acima' ? 'text-goldink' : cl.band === 'abaixo' ? 'text-off' : 'text-slate'}`}>{bandTxt[cl.band]}</span>}
                         </span>
                       </li>
                     )

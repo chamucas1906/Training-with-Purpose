@@ -35,7 +35,7 @@ export default function Avaliacoes() {
                 <tr key={a.id} className="border-b hair row-hover cursor-pointer" onClick={() => s.nav({ page: a.status === 'concluida' ? 'relatorios' : 'avaliacao', id: a.id })}>
                   <td className="px-5 py-3.5 font-mono text-[12.5px] text-slate">{a.id}</td>
                   <td className="font-mono text-[13px]">{fmtDateTime(a.data)}</td>
-                  <td><button className="text-left">{c.nome} <span className="text-slate">· {ageFrom(c.nascimento)}</span></button></td>
+                  <td><button className="text-left py-1">{c.nome} <span className="text-slate">· {ageFrom(c.nascimento)}</span></button></td>
                   <td className="text-slate">{a.tipo === 'inicial' ? 'Inicial' : 'Reavaliação'}</td>
                   <td>{GOALS_SHORT[a.objetivos.principal]}</td>
                   <td className="font-mono text-[13px]">{a.bateria.length ? `${done}/${a.bateria.length}` : '—'}</td>
@@ -59,7 +59,7 @@ export default function Avaliacoes() {
                 <button className="w-full flex items-center gap-4 px-4 py-3 border-b hair row-hover text-left" onClick={() => { setPick(false); startAssessment(s, c) }}>
                   <span className="font-mono text-[12px] text-slate w-[64px]">{c.id}</span>
                   <span className="flex-1">{c.nome} <span className="text-slate">· {ageFrom(c.nascimento)} · {GOALS_SHORT[c.objetivo]}</span></span>
-                  <span className="font-mono text-[11.5px] text-slate">{d ? <span className="text-goldink">Rascunho aberto</span> : last ? `Reavaliação · última ${fmtShort(last.data)}` : 'Inicial'}</span>
+                  <span className="font-mono text-[12px] text-slate">{d ? <span className="text-goldink">Rascunho aberto</span> : last ? `Reavaliação · última ${fmtShort(last.data)}` : 'Inicial'}</span>
                 </button>
               </li>
             )

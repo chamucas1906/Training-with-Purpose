@@ -38,7 +38,7 @@ export default function TestSheet({ t, rec, onClose, onAdd, inBattery }: { t: Te
           <div key={title} className="mb-6">
             <div className="label mb-2">{title}</div>
             <ol className="space-y-1.5 text-[13px]">
-              {items.map((x, i) => <li key={i} className="flex gap-3"><span className="font-mono text-[11.5px] text-slate pt-0.5 w-5">{String(i + 1).padStart(2, '0')}</span><span>{x}</span></li>)}
+              {items.map((x, i) => <li key={i} className="flex gap-3"><span className="font-mono text-[12px] text-slate pt-0.5 w-5">{String(i + 1).padStart(2, '0')}</span><span>{x}</span></li>)}
             </ol>
           </div>
         ))}

@@ -14,8 +14,8 @@ export function Logo({ size = 34, descriptor = true }: { size?: number; descript
       </svg>
       {descriptor && (
         <div className="leading-tight">
-          <div className="font-mono text-[11px] tracking-[0.22em] text-off">PERSONAL TRAINING</div>
-          <div className="font-mono text-[11px] tracking-[0.18em] text-slate mt-0.5">HYBRID PERFORMANCE ASSESSMENT</div>
+          <div className="font-mono text-[12px] tracking-[0.22em] text-off">PERSONAL TRAINING</div>
+          <div className="font-mono text-[12px] tracking-[0.18em] text-slate mt-0.5">HYBRID PERFORMANCE ASSESSMENT</div>
         </div>
       )}
     </div>
@@ -39,7 +39,7 @@ export function SectionTitle({ n, title, right, className = '' }: { n?: string; 
   return (
     <div className={`flex items-center justify-between mb-4 ${className}`}>
       <div className="flex items-baseline gap-3">
-        {n && <span className="font-mono text-[11.5px] text-goldink">{n}</span>}
+        {n && <span className="font-mono text-[12px] text-goldink">{n}</span>}
         <h2 className="font-display uppercase tracking-[0.04em] text-[15px] text-off">{title}</h2>
       </div>
       {right}
@@ -65,7 +65,7 @@ const statusSym: Record<RecStatus, string> = { RECOMENDADO: '→', CONDICIONAL: 
 
 export function StatusTag({ s, small }: { s: RecStatus; small?: boolean }) {
   return (
-    <span className={`inline-flex items-center gap-1.5 border font-mono uppercase tracking-[0.12em] whitespace-nowrap ${small ? 'text-[11px] px-1.5 py-0.5' : 'text-[11px] px-2 py-1'} ${statusStyle[s]}`}>
+    <span className={`inline-flex items-center gap-1.5 border font-mono uppercase tracking-[0.12em] whitespace-nowrap ${small ? 'text-[12px] px-1.5 py-0.5' : 'text-[12px] px-2 py-1'} ${statusStyle[s]}`}>
       <span className="no-underline">{statusSym[s]}</span>{STATUS_LABEL[s]}
     </span>
   )
@@ -73,7 +73,7 @@ export function StatusTag({ s, small }: { s: RecStatus; small?: boolean }) {
 
 export function Tag({ children, tone = 'line' }: { children: React.ReactNode; tone?: 'line' | 'gold' | 'solid' | 'dim' }) {
   const cls = tone === 'gold' ? 'border-gold text-goldink' : tone === 'solid' ? 'border-gold bg-gold text-ink' : tone === 'dim' ? 'hair text-slate' : 'border-off/30 text-off'
-  return <span className={`inline-flex items-center gap-1 border px-2 py-0.5 font-mono text-[11px] uppercase tracking-[0.12em] whitespace-nowrap ${cls}`}>{children}</span>
+  return <span className={`inline-flex items-center gap-1 border px-2 py-0.5 font-mono text-[12px] uppercase tracking-[0.12em] whitespace-nowrap ${cls}`}>{children}</span>
 }
 
 export function Stat({ n, label, value, unit, foot, onClick }: { n: string; label: string; value: React.ReactNode; unit?: string; foot?: React.ReactNode; onClick?: () => void }) {
@@ -81,7 +81,7 @@ export function Stat({ n, label, value, unit, foot, onClick }: { n: string; labe
     <button onClick={onClick} className={`text-left border hair p-5 relative group ${onClick ? 'hover:border-gold/70 cursor-pointer' : 'cursor-default'}`}>
       <div className="flex justify-between items-start">
         <span className="label">{label}</span>
-        <span className="font-mono text-[11px] text-slate">{n}</span>
+        <span className="font-mono text-[12px] text-slate">{n}</span>
       </div>
       <div className="mt-4 flex items-baseline gap-2">
         <span className="font-display text-[46px] leading-none text-goldink">{value}</span>
@@ -92,7 +92,33 @@ export function Stat({ n, label, value, unit, foot, onClick }: { n: string; labe
   )
 }
 
+// Diálogo acessível: foco para dentro ao abrir, Tab preso no diálogo, foco devolvido ao gatilho ao fechar.
+function useDialogFocus(open: boolean, ref: React.RefObject<HTMLElement>) {
+  // O gatilho é guardado no render (antes de um autoFocus interno lhe tirar o foco).
+  const prevRef = useRef<HTMLElement | null>(null)
+  if (open && !prevRef.current) prevRef.current = document.activeElement as HTMLElement | null
+  useEffect(() => {
+    if (!open) return
+    const root = ref.current
+    const focusables = () => [...(root?.querySelectorAll<HTMLElement>('a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])') ?? [])].filter((e) => e.offsetParent !== null)
+    if (root && !root.contains(document.activeElement)) (root.querySelector<HTMLElement>('input,select,textarea') ?? focusables()[0] ?? root).focus()
+    const trap = (e: KeyboardEvent) => {
+      if (e.key !== 'Tab') return
+      const f = focusables()
+      if (!f.length) return
+      const first = f[0], last = f[f.length - 1]
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus() }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus() }
+    }
+    window.addEventListener('keydown', trap)
+    return () => { window.removeEventListener('keydown', trap); prevRef.current?.focus?.(); prevRef.current = null }
+  }, [open, ref])
+}
+
 export function Modal({ open, onClose, title, n, children, width = 640, footer }: { open: boolean; onClose: () => void; title: string; n?: string; children: React.ReactNode; width?: number; footer?: React.ReactNode }) {
+  const tid = useId()
+  const dlg = useRef<HTMLDivElement>(null)
+  useDialogFocus(open, dlg)
   useEffect(() => {
     if (!open) return
     const h = (e: KeyboardEvent) => e.key === 'Escape' && onClose()
@@ -102,11 +128,11 @@ export function Modal({ open, onClose, title, n, children, width = 640, footer }
   if (!open) return null
   return (
     <div className="fixed inset-0 z-50 flex items-start justify-center pt-[8vh] bg-ink/50" onMouseDown={onClose}>
-      <div className="bg-navy border hair-strong fade-in max-h-[84vh] flex flex-col" style={{ width }} onMouseDown={(e) => e.stopPropagation()}>
+      <div ref={dlg} role="dialog" aria-modal="true" aria-labelledby={tid} tabIndex={-1} className="bg-navy border hair-strong fade-in max-h-[84vh] max-w-[calc(100vw-2rem)] flex flex-col" style={{ width }} onMouseDown={(e) => e.stopPropagation()}>
         <div className="flex items-center justify-between px-6 py-4 border-b hair">
           <div className="flex items-baseline gap-3">
-            {n && <span className="font-mono text-[11.5px] text-goldink">{n}</span>}
-            <h3 className="font-display uppercase tracking-[0.04em] text-[17px]">{title}</h3>
+            {n && <span className="font-mono text-[12px] text-goldink">{n}</span>}
+            <h3 id={tid} className="font-display uppercase tracking-[0.04em] text-[17px]">{title}</h3>
           </div>
           <button onClick={onClose} className="font-mono text-slate hover:text-goldink text-[18px] leading-none" aria-label="Fechar">×</button>
         </div>
@@ -118,6 +144,8 @@ export function Modal({ open, onClose, title, n, children, width = 640, footer }
 }
 
 export function Drawer({ open, onClose, children, width = 520 }: { open: boolean; onClose: () => void; children: React.ReactNode; width?: number }) {
+  const dlg = useRef<HTMLElement>(null)
+  useDialogFocus(open, dlg)
   useEffect(() => {
     if (!open) return
     const h = (e: KeyboardEvent) => e.key === 'Escape' && onClose()
@@ -127,7 +155,7 @@ export function Drawer({ open, onClose, children, width = 520 }: { open: boolean
   if (!open) return null
   return (
     <div className="fixed inset-0 z-50 bg-ink/50" onMouseDown={onClose}>
-      <aside className="absolute right-0 top-0 h-full bg-navy border-l hair-strong overflow-y-auto fade-in" style={{ width }} onMouseDown={(e) => e.stopPropagation()}>
+      <aside ref={dlg} role="dialog" aria-modal="true" aria-label="Detalhe" tabIndex={-1} className="absolute right-0 top-0 h-full max-w-full bg-navy border-l hair-strong overflow-y-auto fade-in" style={{ width }} onMouseDown={(e) => e.stopPropagation()}>
         <button onClick={onClose} className="absolute right-5 top-4 font-mono text-slate hover:text-goldink text-[20px]" aria-label="Fechar">×</button>
         {children}
       </aside>
@@ -140,8 +168,8 @@ export function TriToggle({ value, onChange }: { value: Tri | undefined; onChang
   return (
     <div className="inline-flex border hair-strong">
       {opt.map((o) => (
-        <button key={o.l} onClick={() => onChange(value === o.v ? null : o.v)}
-          className={`px-3 py-1 font-mono text-[11.5px] uppercase tracking-[0.12em] transition-colors ${value === o.v ? (o.v === 'sim' ? 'bg-gold text-ink' : 'bg-off/90 text-paper') : 'text-slate hover:text-off'}`}>
+        <button key={o.l} aria-pressed={value === o.v} onClick={() => onChange(value === o.v ? null : o.v)}
+          className={`px-3 py-1 font-mono text-[12px] uppercase tracking-[0.12em] transition-colors ${value === o.v ? (o.v === 'sim' ? 'bg-gold text-ink' : 'bg-off/90 text-paper') : 'text-slate hover:text-off'}`}>
           {o.l}
         </button>
       ))}
@@ -159,9 +187,9 @@ export function SaveIndicator() {
 export function Toasts() {
   const { toasts } = useStore()
   return (
-    <div className="fixed bottom-6 right-6 z-[60] flex flex-col gap-2">
+    <div role="status" aria-live="polite" className="fixed bottom-20 left-4 right-4 sm:bottom-6 sm:left-auto sm:right-6 z-[60] flex flex-col gap-2">
       {toasts.map((t) => (
-        <div key={t.id} className="fade-in bg-navy border border-gold px-4 py-3 text-[13px] flex items-center gap-3 min-w-[280px]">
+        <div key={t.id} className="fade-in bg-navy border border-gold px-4 py-3 text-[13px] flex items-center gap-3 min-w-[280px] max-w-[calc(100vw-3rem)]">
           <span className="font-mono text-goldink">→</span>{t.msg}
         </div>
       ))}
@@ -208,7 +236,7 @@ export function Seg<T extends string>({ value, options, onChange }: { value: T; 
   return (
     <div className="inline-flex border hair-strong">
       {options.map((o) => (
-        <button key={o.v} onClick={() => onChange(o.v)} className={`px-3 py-1.5 font-mono text-[11.5px] uppercase tracking-[0.12em] transition-colors ${value === o.v ? 'bg-gold text-ink' : 'text-slate hover:text-off'}`}>
+        <button key={o.v} aria-pressed={value === o.v} onClick={() => onChange(o.v)} className={`px-3 py-1.5 font-mono text-[12px] uppercase tracking-[0.12em] transition-colors ${value === o.v ? 'bg-gold text-ink' : 'text-slate hover:text-off'}`}>
           {o.l}
         </button>
       ))}
@@ -221,15 +249,15 @@ export function NumInput({ value, onChange, unit, step = 0.1, placeholder }: { v
     <div className="relative">
       <input type="number" step={step} className="field pr-12 font-mono" value={value ?? ''} placeholder={placeholder ?? '—'}
         onChange={(e) => onChange(e.target.value === '' ? undefined : parseFloat(e.target.value))} />
-      {unit && <span className="absolute right-3 top-1/2 -translate-y-1/2 font-mono text-[11.5px] text-slate pointer-events-none">{unit}</span>}
+      {unit && <span className="absolute right-3 top-1/2 -translate-y-1/2 font-mono text-[12px] text-slate pointer-events-none">{unit}</span>}
     </div>
   )
 }
 
-export const chartAxis = { stroke: 'rgba(90,107,125,0.5)', tick: { fill: '#465668', fontSize: 10.5, fontFamily: 'JetBrains Mono' }, tickLine: false, tickFormatter: (v: number | string) => (typeof v === 'number' ? (Number.isInteger(v) ? String(v) : v.toFixed(1).replace('.', ',')) : v) }
+export const chartAxis = { stroke: 'rgba(90,107,125,0.5)', tick: { fill: '#465668', fontSize: 12, fontFamily: 'JetBrains Mono' }, tickLine: false, tickFormatter: (v: number | string) => (typeof v === 'number' ? (Number.isInteger(v) ? String(v) : v.toFixed(1).replace('.', ',')) : v) }
 export const chartTooltip = {
   contentStyle: { background: '#FFFFFF', border: '1px solid #C9A961', borderRadius: 0, fontFamily: 'Inter', fontSize: 12 },
-  labelStyle: { color: '#465668', fontFamily: 'JetBrains Mono', fontSize: 10.5, textTransform: 'uppercase' as const, letterSpacing: '0.1em' },
+  labelStyle: { color: '#465668', fontFamily: 'JetBrains Mono', fontSize: 12, textTransform: 'uppercase' as const, letterSpacing: '0.1em' },
   itemStyle: { color: '#0F1B2D' },
   cursor: { stroke: 'rgba(201,169,97,0.4)', strokeWidth: 1 },
 }

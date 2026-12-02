@@ -33,8 +33,8 @@ export default function Relatorios() {
             return (
               <button key={x.id} onClick={() => setId(x.id)} className={`w-full text-left px-4 py-3 border-b hair relative ${x.id === id ? 'text-off' : 'text-slate hover:text-off'}`}>
                 {x.id === id && <span className="absolute left-0 top-0 bottom-0 w-px bg-gold" />}
-                <div className="flex justify-between"><span className="text-[13px]">{cc.nome}</span><span className="font-mono text-[11.5px]">{fmtShort(x.data)}</span></div>
-                <div className="font-mono text-[11px] uppercase tracking-[0.1em] mt-0.5">{x.id} · {x.tipo === 'inicial' ? 'Inicial' : 'Reavaliação'}</div>
+                <div className="flex justify-between"><span className="text-[13px]">{cc.nome}</span><span className="font-mono text-[12px]">{fmtShort(x.data)}</span></div>
+                <div className="font-mono text-[12px] uppercase tracking-[0.1em] mt-0.5">{x.id} · {x.tipo === 'inicial' ? 'Inicial' : 'Reavaliação'}</div>
               </button>
             )
           })}
@@ -62,7 +62,7 @@ export default function Relatorios() {
 }
 
 function H({ n, t }: { n: string; t: string }) {
-  return <div className="flex items-baseline gap-3 mb-4 mt-9"><span className="font-mono text-[11px] text-goldink">{n}</span><h3 className="font-display uppercase tracking-[0.05em] text-[15px] text-off">{t}</h3><span className="flex-1 h-px bg-gold/50" /></div>
+  return <div className="flex items-baseline gap-3 mb-4 mt-9"><span className="font-mono text-[12px] text-goldink">{n}</span><h3 className="font-display uppercase tracking-[0.05em] text-[15px] text-off">{t}</h3><span className="flex-1 h-px bg-gold/50" /></div>
 }
 
 function Report({ a, c, prev }: { a: Assessment; c: Client; prev?: Assessment }) {
@@ -86,16 +86,16 @@ function Report({ a, c, prev }: { a: Assessment; c: Client; prev?: Assessment })
     <article className="w-[794px] mx-auto border hair-strong bg-navy relative grain">
       <div className="px-14 pt-12 pb-10">
         <div className="flex justify-between items-start">
-          <div className="font-mono text-[11px] text-slate tracking-[0.14em]">01 / 02 · RELATÓRIO DE AVALIAÇÃO FÍSICA</div>
+          <div className="font-mono text-[12px] text-slate tracking-[0.14em]">01 / 02 · RELATÓRIO DE AVALIAÇÃO FÍSICA</div>
           <Logo size={26} descriptor={false} />
         </div>
         <div className="mt-14">
-          <div className="font-mono text-[11.5px] text-goldink tracking-[0.16em]">HYBRID PHYSICAL PERFORMANCE ASSESSMENT</div>
-          <h1 className="font-display uppercase text-[54px] leading-[0.95] mt-3">{c.nome}</h1>
+          <div className="font-mono text-[12px] text-goldink tracking-[0.16em]">HYBRID PHYSICAL PERFORMANCE ASSESSMENT</div>
+          <h2 className="font-display uppercase text-[54px] leading-[0.95] mt-3">{c.nome}</h2>
           <div className="h-px bg-gold mt-6 w-24" />
         </div>
         <dl className="grid grid-cols-4 gap-6 mt-7 text-[13px]">
-          {[['ID', c.id], ['Idade', `${idade} anos`], ['Data', fmtDate(a.data)], ['Tipo', a.tipo === 'inicial' ? 'Avaliação inicial' : 'Reavaliação']].map(([k, v]) => <div key={k}><dt className="font-mono text-[11px] tracking-[0.14em] text-slate uppercase">{k}</dt><dd className="mt-1">{v}</dd></div>)}
+          {[['ID', c.id], ['Idade', `${idade} anos`], ['Data', fmtDate(a.data)], ['Tipo', a.tipo === 'inicial' ? 'Avaliação inicial' : 'Reavaliação']].map(([k, v]) => <div key={k}><dt className="font-mono text-[12px] tracking-[0.14em] text-slate uppercase">{k}</dt><dd className="mt-1">{v}</dd></div>)}
         </dl>
 
         <H n="01" t="Objetivos" />
@@ -123,10 +123,10 @@ function Report({ a, c, prev }: { a: Assessment; c: Client; prev?: Assessment })
                   <div className="h-full bg-gold" style={{ width: `${x.v}%` }} />
                   {[33, 66].map((p) => <span key={p} className="absolute top-[-3px] bottom-[-3px] w-px bg-navy" style={{ left: `${p}%` }} />)}
                 </div>
-                <span className="font-mono text-[11px] text-right uppercase">{x.v! >= 90 ? 'Acima' : x.v! >= 60 ? 'Dentro' : 'Abaixo'}</span>
+                <span className="font-mono text-[12px] text-right uppercase">{x.v! >= 90 ? 'Acima' : x.v! >= 60 ? 'Dentro' : 'Abaixo'}</span>
               </div>
             ))}
-            <div className="grid grid-cols-[190px_1fr_54px] gap-4"><span /><div className="flex justify-between font-mono text-[11px] text-slate uppercase tracking-[0.1em]"><span>Abaixo</span><span>Dentro</span><span>Acima</span></div></div>
+            <div className="grid grid-cols-[190px_1fr_54px] gap-4"><span /><div className="flex justify-between font-mono text-[12px] text-slate uppercase tracking-[0.1em]"><span>Abaixo</span><span>Dentro</span><span>Acima</span></div></div>
           </div>
         )}
 
@@ -135,9 +135,9 @@ function Report({ a, c, prev }: { a: Assessment; c: Client; prev?: Assessment })
           {[['Peso', a.antropo.peso, 'kg', prev?.antropo.peso], ['IMC', imc, 'kg/m²', prev?.antropo.peso && prev.antropo.altura ? prev.antropo.peso / Math.pow(prev.antropo.altura / 100, 2) : undefined], ['Cintura', a.antropo.cintura, 'cm', prev?.antropo.cintura], ['Anca', a.antropo.anca, 'cm', prev?.antropo.anca],
             ['Braço', a.antropo.braco, 'cm', prev?.antropo.braco], ['Coxa', a.antropo.coxa, 'cm', prev?.antropo.coxa], ['Massa gorda', a.antropo.gordura, '%', prev?.antropo.gordura], ['Massa muscular', a.antropo.massaMuscular, 'kg', prev?.antropo.massaMuscular]].map(([l, v, u, p]) => (
             <div key={l as string} className="border-r border-b hair p-3">
-              <div className="font-mono text-[11px] tracking-[0.12em] uppercase text-slate">{l as string}</div>
-              <div className="font-display text-[24px] mt-1 leading-none">{fmtNum(v as number | null)}<span className="font-mono text-[11px] text-slate ml-1">{u as string}</span></div>
-              {p != null && v != null && <div className="font-mono text-[11px] text-slate mt-1">{(v as number) - (p as number) > 0 ? '+' : ''}{fmtNum((v as number) - (p as number))} vs anterior</div>}
+              <div className="font-mono text-[12px] tracking-[0.12em] uppercase text-slate">{l as string}</div>
+              <div className="font-display text-[24px] mt-1 leading-none">{fmtNum(v as number | null)}<span className="font-mono text-[12px] text-slate ml-1">{u as string}</span></div>
+              {p != null && v != null && <div className="font-mono text-[12px] text-slate mt-1">{(v as number) - (p as number) > 0 ? '+' : ''}{fmtNum((v as number) - (p as number))} vs anterior</div>}
             </div>
           ))}
         </div>
@@ -145,18 +145,18 @@ function Report({ a, c, prev }: { a: Assessment; c: Client; prev?: Assessment })
 
       <div className="border-t border-dashed hair-strong" />
       <div className="px-14 pt-10 pb-12">
-        <div className="flex justify-between items-start"><div className="font-mono text-[11px] text-slate tracking-[0.14em]">02 / 02 · {c.nome.toUpperCase()}</div><span className="font-mono text-[11px] text-slate">{a.id}</span></div>
+        <div className="flex justify-between items-start"><div className="font-mono text-[12px] text-slate tracking-[0.14em]">02 / 02 · {c.nome.toUpperCase()}</div><span className="font-mono text-[12px] text-slate">{a.id}</span></div>
 
         <H n="04" t="Resultados dos testes" />
         <table className="w-full text-[13px]">
-          <thead><tr className="font-mono text-[11px] uppercase tracking-[0.12em] text-slate text-left border-b hair"><th className="py-2 font-normal">Teste</th><th className="font-normal text-right">Resultado</th><th className="font-normal text-right">Referência*</th><th className="font-normal text-right">Leitura</th></tr></thead>
+          <thead><tr className="font-mono text-[12px] uppercase tracking-[0.12em] text-slate text-left border-b hair"><th className="py-2 font-normal">Teste</th><th className="font-normal text-right">Resultado</th><th className="font-normal text-right">Referência*</th><th className="font-normal text-right">Leitura</th></tr></thead>
           <tbody>
             {rows.map(({ t, cl, ref }) => (
               <tr key={t.id} className="border-b hair">
-                <td className="py-2">{t.nome}<span className="block text-[11.5px] text-slate">{t.capacidade}</span></td>
-                <td className="text-right font-mono">{fmtMetric(cl.value, t.primary!.unit)} <span className="text-slate text-[11px]">{t.primary!.unit}</span></td>
+                <td className="py-2">{t.nome}<span className="block text-[12px] text-slate">{t.capacidade}</span></td>
+                <td className="text-right font-mono">{fmtMetric(cl.value, t.primary!.unit)} <span className="text-slate text-[12px]">{t.primary!.unit}</span></td>
                 <td className="text-right font-mono text-slate text-[12px]">{ref ? `${fmtMetric(ref.lo, t.primary!.unit)}–${fmtMetric(ref.hi, t.primary!.unit)}` : '—'}</td>
-                <td className={`text-right font-mono text-[11.5px] uppercase ${cl.band === 'acima' ? 'text-goldink' : cl.band === 'abaixo' ? 'text-off' : 'text-slate'}`}>{cl.band === 'acima' ? '↑ Acima' : cl.band === 'abaixo' ? '↓ Abaixo' : cl.band === 'dentro' ? '= Dentro' : '—'}</td>
+                <td className={`text-right font-mono text-[12px] uppercase ${cl.band === 'acima' ? 'text-goldink' : cl.band === 'abaixo' ? 'text-off' : 'text-slate'}`}>{cl.band === 'acima' ? '↑ Acima' : cl.band === 'abaixo' ? '↓ Abaixo' : cl.band === 'dentro' ? '= Dentro' : '—'}</td>
               </tr>
             ))}
           </tbody>
@@ -169,9 +169,9 @@ function Report({ a, c, prev }: { a: Assessment; c: Client; prev?: Assessment })
 
         <H n="07" t="Recomendações" />
         <div className="grid grid-cols-3 gap-6 text-[13px] mb-4">
-          <div><div className="font-mono text-[11px] uppercase tracking-[0.12em] text-slate">Frequência</div><div className="mt-1">{a.plano.frequencia || '—'}</div></div>
-          <div><div className="font-mono text-[11px] uppercase tracking-[0.12em] text-slate">Acompanhamento</div><div className="mt-1">{a.plano.servico || '—'}</div></div>
-          <div><div className="font-mono text-[11px] uppercase tracking-[0.12em] text-slate">Próxima reavaliação</div><div className="mt-1 font-display text-[20px] text-goldink leading-none">{fmtDate(a.plano.reavaliacao)}</div></div>
+          <div><div className="font-mono text-[12px] uppercase tracking-[0.12em] text-slate">Frequência</div><div className="mt-1">{a.plano.frequencia || '—'}</div></div>
+          <div><div className="font-mono text-[12px] uppercase tracking-[0.12em] text-slate">Acompanhamento</div><div className="mt-1">{a.plano.servico || '—'}</div></div>
+          <div><div className="font-mono text-[12px] uppercase tracking-[0.12em] text-slate">Próxima reavaliação</div><div className="mt-1 font-display text-[20px] text-goldink leading-none">{fmtDate(a.plano.reavaliacao)}</div></div>
         </div>
         <p className="text-[13px] leading-relaxed">{a.plano.notas || `Prioridade às áreas a desenvolver identificadas, mantendo o trabalho que sustenta os pontos fortes. A reavaliação permite medir o efeito do plano nos mesmos testes e nas mesmas condições.`}</p>
 
@@ -184,8 +184,8 @@ function Report({ a, c, prev }: { a: Assessment; c: Client; prev?: Assessment })
                 return (
                   <div key={m.key} className="flex items-center gap-3 py-1.5 border-b hair text-[13px]">
                     <span className="flex-1 truncate">{m.label}</span>
-                    <span className="font-mono text-slate">{fmtMetric(va, m.unit)}</span><span className="font-mono text-goldink text-[11px]">→</span><span className="font-mono">{fmtMetric(vb, m.unit)}</span>
-                    <span className={`font-mono text-[11px] uppercase w-[78px] text-right ${v === 'melhoria' ? 'text-goldink' : v === 'regressao' ? 'text-off' : 'text-slate'}`}>{VERDICT_LABEL[v].replace('Sem alteração relevante', 'Estável').replace('Variação sem juízo', 'Variação')}</span>
+                    <span className="font-mono text-slate">{fmtMetric(va, m.unit)}</span><span className="font-mono text-goldink text-[12px]">→</span><span className="font-mono">{fmtMetric(vb, m.unit)}</span>
+                    <span className={`font-mono text-[12px] uppercase w-[78px] text-right ${v === 'melhoria' ? 'text-goldink' : v === 'regressao' ? 'text-off' : 'text-slate'}`}>{VERDICT_LABEL[v].replace('Sem alteração relevante', 'Estável').replace('Variação sem juízo', 'Variação')}</span>
                   </div>
                 )
               })}
@@ -196,12 +196,12 @@ function Report({ a, c, prev }: { a: Assessment; c: Client; prev?: Assessment })
         <div className="mt-12 pt-5 border-t border-gold/70 flex items-end justify-between">
           <div>
             <div className="font-display uppercase text-[15px]">{settings.nome}</div>
-            <div className="font-mono text-[11px] text-slate mt-0.5 tracking-[0.1em]">{settings.titulo.toUpperCase()}</div>
+            <div className="font-mono text-[12px] text-slate mt-0.5 tracking-[0.1em]">{settings.titulo.toUpperCase()}</div>
           </div>
-          <div className="flex gap-4 font-mono text-[11px] text-slate"><span className="text-goldink">01</span><span>02</span><span>03</span></div>
+          <div className="flex gap-4 font-mono text-[12px] text-slate"><span className="text-goldink">01</span><span>02</span><span>03</span></div>
           <div className="font-mono text-[12px] text-goldink">{settings.handle}</div>
         </div>
-        <p className="font-mono text-[11px] text-slate mt-4 leading-relaxed">* Valores de referência e cálculos demonstrativos, sem validação científica. Este relatório não substitui avaliação médica.</p>
+        <p className="font-mono text-[12px] text-slate mt-4 leading-relaxed">* Valores de referência e cálculos demonstrativos, sem validação científica. Este relatório não substitui avaliação médica.</p>
       </div>
     </article>
   )

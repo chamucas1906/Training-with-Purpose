@@ -63,15 +63,15 @@ export default function AvaliacaoFlow() {
         {/* navegação de secções */}
         <nav className="sticky top-6 self-start">
           <div className="flex justify-between mb-2"><span className="label">Progresso</span><span className="font-mono text-[12px] text-goldink">{pct}%</span></div>
-          <div className="h-[3px] bg-slate/30 mb-5"><div className="h-full bg-gold transition-all" style={{ width: `${pct}%` }} /></div>
+          <div className="h-[3px] bg-slate/30 mb-5"><div className="h-full bg-gold transition-[width]" style={{ width: `${pct}%` }} /></div>
           <ol className="space-y-0.5">
             {SECTIONS.map((t, i) => (
               <li key={t}>
                 <button onClick={() => setSec(i)} className={`w-full flex items-center gap-3 px-2 py-2 text-left relative ${sec === i ? 'text-off' : 'text-slate hover:text-off'}`}>
                   {sec === i && <span className="absolute left-0 top-1.5 bottom-1.5 w-px bg-gold" />}
-                  <span className={`font-mono text-[11.5px] ${sec === i ? 'text-goldink' : ''}`}>{String(i + 1).padStart(2, '0')}</span>
+                  <span className={`font-mono text-[12px] ${sec === i ? 'text-goldink' : ''}`}>{String(i + 1).padStart(2, '0')}</span>
                   <span className="text-[13px] flex-1 leading-tight">{t}</span>
-                  <span className={`font-mono text-[11px] ${comp[i] === 'done' ? 'text-goldink' : 'text-slate'}`}>{comp[i] === 'done' ? '[×]' : comp[i] === 'partial' ? '[–]' : '[ ]'}</span>
+                  <span className={`font-mono text-[12px] ${comp[i] === 'done' ? 'text-goldink' : 'text-slate'}`}>{comp[i] === 'done' ? '[×]' : comp[i] === 'partial' ? '[–]' : '[ ]'}</span>
                 </button>
               </li>
             ))}
@@ -265,7 +265,7 @@ function S5({ a, upA }: { a: Assessment; upA: UpA }) {
         <div><L>Trabalho maioritariamente sentado</L><TriToggle value={e.trabalhoSentado} onChange={(v) => set({ trabalhoSentado: v })} /></div>
       </div>
       <div><L>Stress percebido</L>
-        <div className="grid grid-cols-5 gap-2">{[1, 2, 3, 4, 5].map((n) => <button key={n} onClick={() => set({ stress: n })} className={`border py-3 font-display text-[18px] ${e.stress === n ? 'border-gold text-goldink' : 'hair text-slate hover:text-off'}`}>{n}<span className="block font-mono text-[11px] tracking-[0.1em] uppercase mt-1">{['Muito baixo', 'Baixo', 'Moderado', 'Elevado', 'Muito elevado'][n - 1]}</span></button>)}</div></div>
+        <div className="grid grid-cols-5 gap-2">{[1, 2, 3, 4, 5].map((n) => <button key={n} onClick={() => set({ stress: n })} className={`border py-3 font-display text-[18px] ${e.stress === n ? 'border-gold text-goldink' : 'hair text-slate hover:text-off'}`}>{n}<span className="block font-mono text-[12px] tracking-[0.1em] uppercase mt-1">{['Muito baixo', 'Baixo', 'Moderado', 'Elevado', 'Muito elevado'][n - 1]}</span></button>)}</div></div>
       <div><L>Alimentação</L><textarea rows={3} className="field resize-none" value={e.alimentacao} onChange={(ev) => set({ alimentacao: ev.target.value })} placeholder="Número de refeições, hábitos, hidratação, álcool…" /></div>
       <div><L>Outras notas</L><textarea rows={2} className="field resize-none" value={e.notas} onChange={(ev) => set({ notas: ev.target.value })} /></div>
     </div>
@@ -301,7 +301,7 @@ function S6({ a, upA, prev }: { a: Assessment; upA: UpA; prev?: Assessment }) {
             <div key={f.k}>
               <L>{f.l}</L>
               <NumInput value={an[f.k]} step={f.step ?? 0.1} unit={f.u} onChange={(v) => set(f.k, v)} />
-              <div className="font-mono text-[11.5px] text-slate mt-1 h-4">{pv != null && <>anterior {fmtNum(pv)}{d != null && <span className="text-off"> · Δ {d > 0 ? '+' : ''}{fmtNum(d)}</span>}</>}</div>
+              <div className="font-mono text-[12px] text-slate mt-1 h-4">{pv != null && <>anterior {fmtNum(pv)}{d != null && <span className="text-off"> · Δ {d > 0 ? '+' : ''}{fmtNum(d)}</span>}</>}</div>
             </div>
           )
         })}
@@ -346,11 +346,11 @@ function S7({ a, c, out }: { a: Assessment; c: Client; out: ReturnType<typeof ru
             const ok = done.includes(id)
             return (
               <div key={id} className="flex items-center gap-4 px-4 py-2.5 border-b hair last:border-0 text-[13px]">
-                <span className="font-mono text-[11.5px] text-slate w-6">{String(i + 1).padStart(2, '0')}</span>
+                <span className="font-mono text-[12px] text-slate w-6">{String(i + 1).padStart(2, '0')}</span>
                 <span className="flex-1">{t.nome}</span>
                 <span className="label">{CATEGORY_SHORT[t.categoria]}</span>
-                <span className="font-mono text-[11.5px] w-[60px] text-right">{t.duracao} min</span>
-                <span className={`font-mono text-[11.5px] w-[30px] text-right ${ok ? 'text-goldink' : 'text-slate'}`}>{ok ? '[×]' : '[ ]'}</span>
+                <span className="font-mono text-[12px] w-[60px] text-right">{t.duracao} min</span>
+                <span className={`font-mono text-[12px] w-[30px] text-right ${ok ? 'text-goldink' : 'text-slate'}`}>{ok ? '[×]' : '[ ]'}</span>
               </div>
             )
           })}

@@ -65,15 +65,15 @@ export default function Execucao() {
 
       <div className="grid grid-cols-[230px_1fr_260px] gap-6 items-start">
         <nav className="sticky top-6">
-          <div className="h-[3px] bg-slate/30 mb-4"><div className="h-full bg-gold transition-all" style={{ width: `${(doneN / a.bateria.length) * 100}%` }} /></div>
+          <div className="h-[3px] bg-slate/30 mb-4"><div className="h-full bg-gold transition-[width]" style={{ width: `${(doneN / a.bateria.length) * 100}%` }} /></div>
           <ol className="border hair">
             {a.bateria.map((x, k) => (
               <li key={x}>
                 <button onClick={() => setI(k)} className={`w-full flex items-center gap-3 px-3 py-2.5 border-b hair last:border-0 text-left relative ${k === i ? 'text-off' : 'text-slate hover:text-off'}`}>
                   {k === i && <span className="absolute left-0 top-0 bottom-0 w-px bg-gold" />}
-                  <span className={`font-mono text-[11.5px] ${k === i ? 'text-goldink' : ''}`}>{String(k + 1).padStart(2, '0')}</span>
+                  <span className={`font-mono text-[12px] ${k === i ? 'text-goldink' : ''}`}>{String(k + 1).padStart(2, '0')}</span>
                   <span className="flex-1 text-[13px] leading-tight">{TEST_MAP[x].nome}</span>
-                  <span className={`font-mono text-[11px] ${hasData(a, x) ? 'text-goldink' : ''}`}>{hasData(a, x) ? '[×]' : '[ ]'}</span>
+                  <span className={`font-mono text-[12px] ${hasData(a, x) ? 'text-goldink' : ''}`}>{hasData(a, x) ? '[×]' : '[ ]'}</span>
                 </button>
               </li>
             ))}
@@ -99,7 +99,7 @@ export default function Execucao() {
           <div className="grid grid-cols-2 gap-8">
             <div>
               <div className="label mb-3">Protocolo</div>
-              <ol className="space-y-2">{t.protocolo.map((p, k) => <li key={k} className="flex gap-3 text-[13px]"><span className="font-mono text-[11.5px] text-goldink pt-0.5">{String(k + 1).padStart(2, '0')}</span><span>{p}</span></li>)}</ol>
+              <ol className="space-y-2">{t.protocolo.map((p, k) => <li key={k} className="flex gap-3 text-[13px]"><span className="font-mono text-[12px] text-goldink pt-0.5">{String(k + 1).padStart(2, '0')}</span><span>{p}</span></li>)}</ol>
               <div className="label mt-6 mb-2">Equipamento</div>
               <div className="flex flex-wrap gap-1.5">{t.equipamento.length ? t.equipamento.map((e) => <Tag key={e} tone="dim">{EQUIP[e].label}</Tag>) : <span className="text-[13px] text-slate">Nenhum</span>}</div>
             </div>
@@ -110,15 +110,15 @@ export default function Execucao() {
                   <div key={f.key} className={t.campos.length === 1 ? 'col-span-2' : ''}>
                     <L>{f.label}</L>
                     {f.type === 'select' ? (
-                      <div className="flex gap-1">{f.options!.map((o) => <button key={o} onClick={() => setField(f.key, o)} className={`flex-1 border py-1.5 font-mono text-[11.5px] uppercase ${val(f.key) === o ? 'border-gold text-goldink' : 'hair text-slate hover:text-off'}`}>{o}</button>)}</div>
+                      <div className="flex gap-1">{f.options!.map((o) => <button key={o} onClick={() => setField(f.key, o)} className={`flex-1 border py-1.5 font-mono text-[12px] uppercase ${val(f.key) === o ? 'border-gold text-goldink' : 'hair text-slate hover:text-off'}`}>{o}</button>)}</div>
                     ) : (
                       <div className="relative">
                         <input type="number" step={f.step ?? 0.1} className="field pr-14 font-mono text-[15px]" value={val(f.key) as number | string}
                           onChange={(e) => setField(f.key, e.target.value === '' ? '' : parseFloat(e.target.value))} />
-                        {f.unit && <span className="absolute right-3 top-1/2 -translate-y-1/2 font-mono text-[11.5px] text-slate">{f.unit}</span>}
+                        {f.unit && <span className="absolute right-3 top-1/2 -translate-y-1/2 font-mono text-[12px] text-slate">{f.unit}</span>}
                       </div>
                     )}
-                    {f.hint && <div className="font-mono text-[11px] text-slate mt-1">{f.hint}</div>}
+                    {f.hint && <div className="font-mono text-[12px] text-slate mt-1">{f.hint}</div>}
                   </div>
                 ))}
               </div>
@@ -126,7 +126,7 @@ export default function Execucao() {
                 <div className="mt-5 border hair p-4">
                   <div className="label mb-3">Cálculo automático · demonstrativo</div>
                   <dl className="space-y-1.5">
-                    {outs.map((o) => <div key={o.label} className="flex justify-between items-baseline text-[13px]"><dt className="text-slate">{o.label}</dt><dd className={o.strong ? 'font-display text-[22px] text-goldink' : 'font-mono'}>{o.value} <span className="font-mono text-[11.5px] text-slate">{o.unit}</span></dd></div>)}
+                    {outs.map((o) => <div key={o.label} className="flex justify-between items-baseline text-[13px]"><dt className="text-slate">{o.label}</dt><dd className={o.strong ? 'font-display text-[22px] text-goldink' : 'font-mono'}>{o.value} <span className="font-mono text-[12px] text-slate">{o.unit}</span></dd></div>)}
                   </dl>
                   {cl.band && ref && t.primary && (
                     <div className="mt-3 pt-3 border-t hair flex items-center justify-between text-[13px]">

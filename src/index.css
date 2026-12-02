@@ -30,11 +30,10 @@ body {
   font-family: Inter, system-ui, sans-serif;
   font-size: 14px;
   -webkit-font-smoothing: antialiased;
-  min-width: 1280px;
 }
 
 @layer components {
-  .label { @apply font-mono text-[11.5px] font-semibold uppercase tracking-[0.12em] text-slate; }
+  .label { @apply font-mono text-[12px] font-semibold uppercase tracking-[0.12em] text-slate; }
   .h-display { @apply font-display uppercase tracking-[0.02em] text-off; }
   .hair { border-color: rgba(70,86,104,0.28); }
   .hair-strong { border-color: rgba(70,86,104,0.55); }
@@ -43,17 +42,19 @@ body {
     border-color: rgba(70,86,104,0.5);
   }
   .field:focus { border-color: var(--rc-gold); }
+  .field:focus-visible { border-color: rgb(var(--c-goldink)); }
   .field::placeholder { color: rgba(70,86,104,0.8); }
   select.field option { background: #fff; color: #0F1B2D; }
-  .btn { @apply inline-flex items-center gap-2 px-4 py-2 font-mono font-semibold text-[12px] uppercase tracking-[0.14em] border transition-colors select-none; }
+  .btn { @apply inline-flex items-center gap-2 px-4 py-2 font-mono font-semibold text-[12px] uppercase tracking-[0.14em] border transition-[color,background-color,border-color,transform] select-none; }
+  .btn:active { transform: scale(0.96); }
   .btn-gold { @apply btn border-gold text-ink bg-gold hover:bg-transparent hover:text-goldink; }
   .btn-line { @apply btn text-off hover:border-gold hover:text-goldink; border-color: rgba(15,27,45,0.35); }
   .btn-ghost { @apply btn border-transparent text-slate hover:text-off; }
   .btn:disabled { @apply opacity-40 pointer-events-none; }
-  .chip { @apply inline-flex items-center gap-1.5 px-2.5 py-1 border whitespace-nowrap font-mono text-[11.5px] font-semibold uppercase tracking-[0.1em] cursor-pointer transition-colors; border-color: rgba(70,86,104,0.5); color: rgb(var(--c-off)); }
+  .chip { @apply inline-flex items-center gap-1.5 px-2.5 py-1 border whitespace-nowrap font-mono text-[12px] font-semibold uppercase tracking-[0.1em] cursor-pointer transition-colors; border-color: rgba(70,86,104,0.5); color: rgb(var(--c-off)); }
   .chip:hover { border-color: var(--rc-gold); }
   .chip-on { border-color: var(--rc-gold) !important; color: rgb(var(--c-goldink)) !important; }
-  .row-hover:hover { background: rgba(15,27,45,0.04); }
+  .row-hover:hover, .row-hover:focus-within { background: rgba(15,27,45,0.04); }
   .surface { background: rgba(15,27,45,0.03); }
 }
 
@@ -78,3 +79,18 @@ input[type=range] { accent-color: var(--rc-gold); }
 @keyframes demoPeak { 0%, 22% { opacity: 0 } 45%, 62% { opacity: 1 } 85%, 100% { opacity: 0 } }
 .demo-peak { animation: demoPeak 2.6s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) { .demo-peak { animation: none; opacity: 0; } }
+
+/* Foco por teclado visível em tudo (ouro-tinta: 5:1 no claro, 6:1 na sidebar escura) */
+:focus-visible { outline: 2px solid rgb(var(--c-goldink)); outline-offset: 2px; }
+.field:focus-visible { outline-offset: 0; }
+
+/* Números alinhados; títulos equilibrados; texto sem órfãos */
+.font-mono, .font-display { font-variant-numeric: tabular-nums; }
+.h-display, h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+
+/* Movimento reduzido: sem entradas animadas nem transições */
+@media (prefers-reduced-motion: reduce) {
+  .fade-in, .grow { animation: none; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; }
+}

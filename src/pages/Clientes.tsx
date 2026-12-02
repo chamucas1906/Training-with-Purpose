@@ -114,9 +114,9 @@ function Carteira() {
           return (
             <div key={st.key} className="min-h-[460px] border hair flex flex-col">
               <div className="px-3 py-3 border-b hair">
-                <div className="font-mono text-[11px] text-goldink mb-1">{String(i + 1).padStart(2, '0')}</div>
+                <div className="font-mono text-[12px] text-goldink mb-1">{String(i + 1).padStart(2, '0')}</div>
                 <div className="font-display uppercase text-[13px] leading-tight tracking-[0.04em] h-[32px]">{st.label}</div>
-                <div className="font-mono text-[11.5px] text-slate mt-1">{cs.length}</div>
+                <div className="font-mono text-[12px] text-slate mt-1">{cs.length}</div>
               </div>
               <div className="p-2 space-y-2 flex-1">
                 {cs.map((c) => {
@@ -127,7 +127,7 @@ function Carteira() {
                       <div className="text-[12px] text-slate mt-1 leading-snug">{c.comercial.servico || 'Sem serviço definido'}</div>
                       {c.comercial.proximaAcao && <div className="text-[12px] mt-2 leading-snug"><span className="text-goldink font-mono">→ </span>{c.comercial.proximaAcao}</div>}
                       <div className="flex items-center justify-between mt-2 pt-2 border-t hair">
-                        <span className={`font-mono text-[11px] ${d > 7 && !['acompanhamento', 'inativo'].includes(st.key) ? 'text-goldink' : 'text-slate'}`}>{fmtDate(c.comercial.dataContacto).slice(0, 6)} · {d}d</span>
+                        <span className={`font-mono text-[12px] ${d > 7 && !['acompanhamento', 'inativo'].includes(st.key) ? 'text-goldink' : 'text-slate'}`}>{fmtDate(c.comercial.dataContacto).slice(0, 6)} · {d}d</span>
                         <span className="flex gap-1 opacity-0 group-hover:opacity-100 group-focus-within:opacity-100">
                           <button aria-label="Mover para a etapa anterior" className="font-mono text-[12px] text-slate hover:text-goldink px-1" onClick={(e) => { e.stopPropagation(); move(c, -1) }}>←</button>
                           <button aria-label="Mover para a etapa seguinte" className="font-mono text-[12px] text-slate hover:text-goldink px-1" onClick={(e) => { e.stopPropagation(); move(c, 1) }}>→</button>

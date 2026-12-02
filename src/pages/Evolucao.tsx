@@ -58,7 +58,7 @@ export default function Evolucao() {
               <div className="flex items-baseline gap-2 mt-3"><span className="font-display text-[40px] leading-none">{fmtMetric(vb, m.unit)}</span><span className="font-mono text-[12px] text-slate">{m.unit}</span></div>
               <div className="flex items-center justify-between mt-3">
                 <span className="font-mono text-[12.5px] text-slate">{va != null && vb != null ? `${vb - va > 0 ? '+' : ''}${fmtMetric(vb - va, m.unit === 's' ? 'x' : m.unit)} desde A` : '—'}</span>
-                <span className={`border px-1.5 py-0.5 font-mono text-[11px] uppercase tracking-[0.1em] ${vTone(v)}`}>{SHORT[v]}</span>
+                <span className={`border px-1.5 py-0.5 font-mono text-[12px] uppercase tracking-[0.1em] ${vTone(v)}`}>{SHORT[v]}</span>
               </div>
             </div>
           )
@@ -115,7 +115,7 @@ export default function Evolucao() {
                   <td className="font-mono text-right text-slate">{fmtMetric(va, m.unit)}</td>
                   <td className="font-mono text-right">{fmtMetric(vb, m.unit)}</td>
                   <td className="font-mono text-right">{d == null ? '—' : `${d > 0 ? '+' : ''}${fmtMetric(d, m.unit === 's' ? 'x' : m.unit)}`}</td>
-                  <td className="pl-8"><span className={`border px-2 py-0.5 font-mono text-[11px] uppercase tracking-[0.1em] ${vTone(v)}`}>{VERDICT_LABEL[v]}</span></td>
+                  <td className="pl-8"><span className={`border px-2 py-0.5 font-mono text-[12px] uppercase tracking-[0.1em] ${vTone(v)}`}>{VERDICT_LABEL[v]}</span></td>
                   <td className="pr-5 text-[12.5px] text-slate">{m.nota} · limiar {fmtMetric(m.mcid, m.unit === 's' ? 'x' : m.unit)} {m.unit}</td>
                 </tr>
               )
@@ -142,7 +142,7 @@ function TestRow({ m, list, a, b }: { m: Metric; list: Assessment[]; a: Assessme
       <span className="font-mono text-goldink">→</span>
       <span className="font-mono w-[54px]">{fmtMetric(vb, m.unit)}</span>
       <Spark vals={vals} />
-      <span className={`border px-1.5 py-0.5 font-mono text-[11px] uppercase tracking-[0.08em] w-[92px] text-center ${vTone(v)}`}>{SHORT[v]}</span>
+      <span className={`border px-1.5 py-0.5 font-mono text-[12px] uppercase tracking-[0.08em] w-[92px] text-center ${vTone(v)}`}>{SHORT[v]}</span>
     </div>
   )
 }
@@ -164,13 +164,13 @@ function ChartPanel({ n, title, data, keys, unit, a, b, dual, legend, small, not
       {has ? (
         <div className={small ? 'h-[130px] -ml-3' : 'h-[210px] -ml-3'}>
           <ResponsiveContainer>
-            <LineChart data={data}>
+            <LineChart accessibilityLayer data={data}>
               <CartesianGrid vertical={false} stroke="rgba(90,107,125,0.2)" />
               <XAxis dataKey="d" {...chartAxis} axisLine={false} />
               <YAxis yAxisId="a" {...chartAxis} axisLine={false} width={38} domain={['auto', 'auto']} />
               {dual && <YAxis yAxisId="b" orientation="right" {...chartAxis} axisLine={false} width={34} domain={['auto', 'auto']} />}
               <Tooltip {...chartTooltip} />
-              {legend && <Legend wrapperStyle={{ fontFamily: 'JetBrains Mono', fontSize: 10, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#465668' }} iconType="plainline" />}
+              {legend && <Legend wrapperStyle={{ fontFamily: 'JetBrains Mono', fontSize: 12, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#465668' }} iconType="plainline" />}
               {keys.map((k, i) => (
                 <Line key={k} yAxisId={dual && i === 1 ? 'b' : 'a'} dataKey={k} stroke={lineColors[i]} strokeWidth={i === 0 ? 2 : 1.5} strokeDasharray={i === 2 ? '4 3' : undefined} connectNulls
                   dot={(p: { cx?: number; cy?: number; payload?: { d: string }; index?: number }) => { const sel = p.payload?.d === da || p.payload?.d === db; return <circle key={`${k}-${p.index}`} cx={p.cx} cy={p.cy} r={sel ? 4.5 : 2.5} fill={sel ? '#0F1B2D' : lineColors[i]} stroke={lineColors[i]} strokeWidth={sel ? 2 : 0} /> }}

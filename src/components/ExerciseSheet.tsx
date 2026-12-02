@@ -28,7 +28,7 @@ function MediaEditor({ ex }: { ex: Exercise }) {
   const ok = f.url.trim() && f.licence.trim() && /^(https:\/\/|\/|\.\/)/.test(f.url.trim())
   return (
     <div className="mt-3 w-[180px]">
-      {!open && <button className="font-mono text-[11.5px] uppercase tracking-[0.12em] text-slate hover:text-goldink" onClick={() => setOpen(true)}>{own ? '[ ] Alterar demonstração' : '[ ] Associar demonstração'}</button>}
+      {!open && <button className="font-mono text-[12px] uppercase tracking-[0.12em] text-slate hover:text-goldink" onClick={() => setOpen(true)}>{own ? '[ ] Alterar demonstração' : '[ ] Associar demonstração'}</button>}
       {open && (
         <div className="border hair p-3 space-y-2 w-[420px] -mr-[240px] relative z-10 bg-navy">
           <div className="text-slate text-[13px]">Só ficheiros de que tens licença ou autorização. Os GIFs do openGym (Gym visual) não podem ser usados.</div>

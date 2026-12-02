@@ -68,10 +68,10 @@ export default function Dashboard() {
 
       <div className="grid grid-cols-3 gap-4 mb-4">
         <Panel className="col-span-2">
-          <SectionTitle n="05" title="Avaliações realizadas" right={<div className="flex items-center gap-4 font-mono text-[11px] uppercase tracking-[0.12em] text-slate"><span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 bg-gold" />Iniciais</span><span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 bg-off/70" />Reavaliações</span><span className="text-off">{total12} / 12 meses</span></div>} />
+          <SectionTitle n="05" title="Avaliações realizadas" right={<div className="flex items-center gap-4 font-mono text-[12px] uppercase tracking-[0.12em] text-slate"><span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 bg-gold" />Iniciais</span><span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 bg-off/70" />Reavaliações</span><span className="text-off">{total12} / 12 meses</span></div>} />
           <div className="h-[250px] -ml-3">
             <ResponsiveContainer>
-              <BarChart data={series} barCategoryGap="28%">
+              <BarChart accessibilityLayer data={series} barCategoryGap="28%">
                 <CartesianGrid vertical={false} stroke="rgba(90,107,125,0.2)" />
                 <XAxis dataKey="mes" {...chartAxis} axisLine={false} />
                 <YAxis {...chartAxis} axisLine={false} width={30} allowDecimals={false} />

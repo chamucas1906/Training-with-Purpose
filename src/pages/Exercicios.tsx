@@ -70,14 +70,14 @@ export default function Exercicios() {
 
       <div className="flex items-center justify-between mt-6 mb-2">
         <div className="label">{fmt(list.length)} {list.length === 1 ? 'resultado' : 'resultados'}{active && ` de ${fmt(rows.length)}`}</div>
-        {active && <button className="font-mono text-[11.5px] uppercase tracking-[0.12em] text-slate hover:text-goldink" onClick={() => { setQ(EMPTY_QUERY); setShown(PAGE) }}>[×] Limpar filtros</button>}
+        {active && <button className="font-mono text-[12px] uppercase tracking-[0.12em] text-slate hover:text-goldink" onClick={() => { setQ(EMPTY_QUERY); setShown(PAGE) }}>[×] Limpar filtros</button>}
       </div>
 
       {view === 'lista' ? (
         <div className="border-t hair">
           {list.slice(0, shown).map((r, i) => (
             <button key={r.ex.uid} onClick={() => setSel(r.ex.uid)} className="row-hover w-full text-left grid grid-cols-[36px_56px_1fr_190px_170px_150px] gap-4 items-center px-1 py-2 border-b hair">
-              <span className="font-mono text-[11.5px] text-slate">{String(i + 1).padStart(2, '0')}</span>
+              <span className="font-mono text-[12px] text-slate">{String(i + 1).padStart(2, '0')}</span>
               <DemoPlayer media={thumb(resolveMedia(r.ex.uid, catalogo))} alt="" size={56} compact />
               <span className="min-w-0"><span className="block truncate text-[14.5px]">{nameOf(r.ex)}</span>{r.ex.name['pt-PT'] && r.ex.name.en && <span className="block truncate text-slate text-[12.5px]">{r.ex.name.en}</span>}</span>
               <span>{r.ex.primaryMuscle ? <Tag tone="gold">{lab(SECONDARY_PT, r.ex.primaryMuscle)}</Tag> : <span className="text-slate">—</span>}</span>

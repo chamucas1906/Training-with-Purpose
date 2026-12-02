@@ -1,7 +1,9 @@
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react'
 import type { Assessment, Client, Settings } from './types'
 import { ASSESSMENTS, CLIENTS, DEFAULT_SETTINGS } from './data/mock'
-import { ageFrom, pad } from './lib/utils'
+import { ageFrom, isoDate, pad } from './lib/utils'
+import type { BodyMetric, Plan, WorkoutSession } from './student/types'
+import { buildStudentDemo } from './student/data'
 import type { EngineInput } from './engine/recommend'
 import type { CatalogueLocal, Exercise, MediaRef } from './data/catalogue/types'
 import { EMPTY_LOCAL } from './lib/catalogue'
@@ -9,7 +11,11 @@ import { EMPTY_LOCAL } from './lib/catalogue'
 export type Page = 'dashboard' | 'clientes' | 'cliente' | 'avaliacoes' | 'avaliacao' | 'motor' | 'execucao' | 'evolucao' | 'relatorios' | 'definicoes' | 'perfil' | 'exercicios'
 export interface Route { page: Page; id?: string; tab?: string }
 
-interface Data { clients: Client[]; assessments: Assessment[]; settings: Settings; catalogo: CatalogueLocal }
+interface Data {
+  clients: Client[]; assessments: Assessment[]; settings: Settings; catalogo: CatalogueLocal
+  // Modo aluno (Fase 1: dados de demonstração; a Fase 3 troca isto por Supabase)
+  plans: Plan[]; sessions: WorkoutSession[]; metrics: BodyMetric[]
+}
 type SaveState = { state: 'idle' | 'saving' | 'saved'; at?: string }
 
 interface Store extends Data {
@@ -19,6 +25,11 @@ interface Store extends Data {
   upsertAssessment: (a: Assessment, silent?: boolean) => void
   deleteAssessment: (id: string) => void
   setSettings: (s: Settings) => void
+  saveSession: (s: WorkoutSession) => void
+  addMetric: (m: BodyMetric) => void
+  /** Id do cliente cujo modo aluno está a ser pré-visualizado (null = modo PT). Não é persistido. */
+  studentPreview: string | null
+  setStudentPreview: (clientId: string | null) => void
   saveExercise: (e: Exercise) => void
   deleteExercise: (uid: string) => void
   setMedia: (uid: string, m: MediaRef | null) => void
@@ -33,7 +44,10 @@ interface Store extends Data {
 const KEY = 'rc-hppa-v3'
 const Ctx = createContext<Store>(null as unknown as Store)
 
-const initial = (): Data => ({ clients: CLIENTS, assessments: ASSESSMENTS, settings: DEFAULT_SETTINGS, catalogo: EMPTY_LOCAL })
+const initial = (): Data => ({
+  clients: CLIENTS, assessments: ASSESSMENTS, settings: DEFAULT_SETTINGS, catalogo: EMPTY_LOCAL,
+  ...buildStudentDemo(CLIENTS, ASSESSMENTS, isoDate(new Date())),
+})
 // Estado antigo (sem `catalogo`) continua válido: o que falta vem dos valores por omissão.
 function load(): Data | null {
   try { const raw = localStorage.getItem(KEY); return raw ? { ...initial(), ...JSON.parse(raw) } : null } catch { return null }
@@ -44,6 +58,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   const [route, setRoute] = useState<Route>({ page: 'dashboard' })
   const [save, setSave] = useState<SaveState>({ state: 'idle' })
   const [toasts, setToasts] = useState<{ id: number; msg: string }[]>([])
+  const [studentPreview, setStudentPreview] = useState<string | null>(() => new URLSearchParams(window.location.search).get('aluno'))
   const timer = useRef<number>()
 
   useEffect(() => { try { localStorage.setItem(KEY, JSON.stringify(data)) } catch { /* sem armazenamento */ } }, [data])
@@ -61,7 +76,9 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   }, [])
 
   const store = useMemo<Store>(() => ({
-    ...data, route, save, toasts, toast,
+    ...data, route, save, toasts, toast, studentPreview, setStudentPreview,
+    saveSession: (s) => setData((d) => ({ ...d, sessions: d.sessions.some((x) => x.id === s.id) ? d.sessions.map((x) => (x.id === s.id ? s : x)) : [...d.sessions, s] })),
+    addMetric: (m) => setData((d) => ({ ...d, metrics: [...d.metrics, m] })),
     nav: (r) => { setRoute(r); document.getElementById('main')?.scrollTo({ top: 0 }) },
     upsertClient: (c) => { setData((d) => ({ ...d, clients: d.clients.some((x) => x.id === c.id) ? d.clients.map((x) => (x.id === c.id ? c : x)) : [...d.clients, c] })); markSaving() },
     upsertAssessment: (a, silent) => {
@@ -87,7 +104,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       while (data.assessments.some((a) => a.id === id)) id = id + 'b'
       return id
     },
-  }), [data, route, save, toasts, toast, markSaving])
+  }), [data, route, save, toasts, toast, markSaving, studentPreview])
 
   return <Ctx.Provider value={store}>{children}</Ctx.Provider>
 }

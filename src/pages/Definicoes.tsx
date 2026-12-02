@@ -9,6 +9,7 @@ export default function Definicoes() {
   const s = useStore()
   const isPerfil = s.route.page === 'perfil'
   const [confirmReset, setConfirmReset] = useState(false)
+  const [aluno, setAluno] = useState(s.clients[0]?.id ?? '')
   const eq = s.settings.equipamento
   const toggle = (k: EquipKey) => s.setSettings({ ...s.settings, equipamento: { ...eq, [k]: !eq[k] } })
   const grupos = [...new Set(Object.values(EQUIP).map((e) => e.grupo))]
@@ -36,7 +37,7 @@ export default function Definicoes() {
             <div className="py-4"><Logo size={48} /></div>
             <div className="grid grid-cols-4 gap-2 mt-4">
               {[['Navy', '#0F1B2D', '70%'], ['Off-white', '#0F1B2D', '20%'], ['Dourado', '#C9A961', '8%'], ['Ardósia', '#5A6B7D', '2%']].map(([n, h, p]) => (
-                <div key={h}><div className="h-14 border hair" style={{ background: h }} /><div className="text-[13px] mt-1.5">{n}</div><div className="font-mono text-[11px] text-slate">{h} · {p}</div></div>
+                <div key={h}><div className="h-14 border hair" style={{ background: h }} /><div className="text-[13px] mt-1.5">{n}</div><div className="font-mono text-[12px] text-slate">{h} · {p}</div></div>
               ))}
             </div>
             <div className="mt-5 pt-4 border-t hair space-y-1.5">
@@ -60,7 +61,7 @@ export default function Definicoes() {
                     <button key={k} onClick={() => toggle(k)} className={`flex items-center gap-3 border px-3 py-2.5 text-left transition-colors ${eq[k] ? 'border-gold/70' : 'hair opacity-60 hover:opacity-100'}`}>
                       <span className={`font-mono text-[12px] ${eq[k] ? 'text-goldink' : 'text-slate'}`}>{eq[k] ? '[×]' : '[ ]'}</span>
                       <span className="flex-1 text-[13px]">{EQUIP[k].label}</span>
-                      <span className="font-mono text-[11px] text-slate">{affected(k)} testes</span>
+                      <span className="font-mono text-[12px] text-slate">{affected(k)} testes</span>
                     </button>
                   ))}
                 </div>
@@ -76,12 +77,19 @@ export default function Definicoes() {
               <p className="text-[13px] text-slate mt-3">Ajustável em cada avaliação. O motor usa este valor para limitar a bateria recomendada.</p>
             </Panel>
             <Panel>
-              <SectionTitle n="03" title="Dados de demonstração" />
+              <SectionTitle n="03" title="Modo aluno" />
+              <p className="text-[13px] text-slate mb-4">Vê a app como a vê um aluno, em formato de telemóvel, com os dados de exemplo do cliente escolhido.</p>
+              <L>Aluno</L>
+              <select className="field mb-3" value={aluno} onChange={(e) => setAluno(e.target.value)}>{s.clients.map((c) => <option key={c.id} value={c.id}>{c.nome}</option>)}</select>
+              <button className="btn-gold w-full justify-center" disabled={!aluno} onClick={() => s.setStudentPreview(aluno)}>Pré-visualizar como aluno</button>
+            </Panel>
+            <Panel>
+              <SectionTitle n="04" title="Dados de demonstração" />
               <p className="text-[13px] text-slate mb-4">Todos os clientes, avaliações e resultados são fictícios e ficam guardados apenas neste navegador.</p>
               <button className="btn-line w-full justify-center" onClick={() => setConfirmReset(true)}>Repor dados de demonstração</button>
             </Panel>
             <Panel>
-              <SectionTitle n="04" title="Sobre o motor" />
+              <SectionTitle n="05" title="Sobre o motor" />
               <ul className="text-[13px] text-slate space-y-1.5">
                 <li className="flex gap-2"><span className="font-mono text-goldink">→</span>Regras demonstrativas e transparentes</li>
                 <li className="flex gap-2"><span className="font-mono text-goldink">→</span>Idade nunca usada isoladamente para excluir</li>
