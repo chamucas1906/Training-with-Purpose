@@ -42,3 +42,32 @@ Decisões de produto a confirmar: `trainer` tem acesso e delete total sobre todo
 - Tokens de convite aleatórios, guardados só em hash, de uso único.
 
 O repositório é **público**: ponderar não publicar este ficheiro antes de corrigir os achados.
+
+## Estado após a 0003 — 2026-12-04
+SEC-14 a 18 corrigidos em `0003_security.sql`; migrações 0001–0003 e `rls_test.sql` passam num Postgres 17 descartável (59 `ok`). Não aplicado a nenhum Supabase.
+Consequências: o aluno usa `my_results()` e `my_body_metrics()` (`v_test_history` fica só para staff); `assessments.summary` continua visível ao aluno; membros novos só pelo backend; uma ficha já ligada só se desliga pelo backend; colunas novas em `clients` precisam de grant; o último owner não consegue apagar a conta sem transferir a org.
+Residual: um trainer ainda pode mudar o email de uma ficha não ligada e convidar-se.
+
+## Segunda passagem — 2026-12-04 (testes de ataque)
+Método: cenários de ataque sobre 0001+0002 num Postgres 17 descartável com `tests/sql/supabase_stub.sql`; leitura dos scripts de importação, store e media; lockfile; padrões de segredos no histórico; definições do GitHub.
+
+| ID | Gravidade | Achado (R = reproduzido) | Correção proposta |
+|---|---|---|---|
+| SEC-14 | Alta | R. O aluno lê `assessment_results.notes` e `body_metrics.notes` escritas pelo PT (também expostas por desenho: `assessments.summary`). A 0002 só fechou `clients`. | Confirmar que campos o aluno pode ver; dar-lhos por RPC/view, como `my_client`. |
+| SEC-15 | Média | R. Quem criar uma org liga qualquer utilizador (conhecendo o uuid) a uma ficha ou como membro, sem consentimento; `my_client()` passa a devolver a ficha falsa. | `clients.user_id` só por `accept_invite` (grants por coluna); membros só por convite. |
+| SEC-16 | Média | R. `trainer` re-liga a ficha de um aluno a outra conta (a própria incluída), contornando o SEC-04. | Mesma correção do SEC-15. |
+| SEC-17 | Média | R. `trainer` apaga todos os clientes, com avaliações e consentimentos em cascata. | Delete só para owner, ou arquivar em vez de apagar. |
+| SEC-18 | Média | R. O owner pode remover o último owner e deixar a org órfã. | Trigger que o impeça. |
+| SEC-19 | Baixa | R. Sem limites de tamanho nem de datas: um aluno gravou 5 MB numa nota. | `check (length(...))`, limites em datas, rate limiting. |
+| SEC-20 | Baixa | R. `assessed_by` (e, por leitura, `created_by`) é falsificável pelo staff. | Preencher por trigger. |
+| SEC-21 | Baixa | `authenticated` tem TRUNCATE (ignora RLS) pelos grants por defeito; confirmado o privilégio no stub, sem caminho conhecido pela API. | `revoke truncate, references, trigger`. |
+| SEC-22 | Média | GitHub: `main` sem proteção; Dependabot security updates desligado. Secret scanning e push protection ligados. | Ativar ambos. |
+| SEC-23 | Baixa | Email pessoal nos autores de commits de um repo público. | Usar o endereço `noreply` do GitHub. |
+| SEC-24 | Baixa | `import-repdb.mjs` aceita caminhos `../` vindos do dataset e copiaria o ficheiro para `public/`. Só com fonte maliciosa. | Rejeitar caminhos fora de `--src`. |
+
+Confirmado por R: criação ilimitada de organizações por alunos. Bloqueado: trainer promover-se a owner; trainer tornar um teste global.
+
+A verificar ao ligar o Supabase: "Confirm email" ativo (sem isso o SEC-04 não protege); schema `app` não exposto; políticas de Storage para `reports` (não existem); advisors do projeto.
+No frontend (protótipo): `?aluno=<id>` abre o modo aluno de qualquer cliente sem autenticação, o que não pode passar para produção; URLs de media externas permitem rastreio se vierem a ser partilhadas.
+Sem achados: lockfile (249 pacotes, todos do registry npm com integrity; scripts de instalação só em esbuild e fsevents); padrões de chaves no histórico; metadados Exif nas imagens.
+Não verificado: nenhum Supabase real, conteúdo dos zips, licenças.

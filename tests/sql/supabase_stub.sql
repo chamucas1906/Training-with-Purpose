@@ -1,5 +1,5 @@
 -- Imitação mínima do Supabase para correr as migrações num Postgres vazio.
--- Ordem: este ficheiro, 0001_init.sql, 0002_security.sql, rls_test.sql
+-- Ordem: este ficheiro, 0001_init.sql, 0002_security.sql, 0003_security.sql, rls_test.sql
 create role anon nologin;
 create role authenticated nologin;
 create schema auth;
